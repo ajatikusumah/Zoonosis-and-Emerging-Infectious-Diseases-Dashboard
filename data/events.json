@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T01:09:16.526741Z",
+    "generated_at": "2026-12-05T07:56:14.956910Z",
     "update_interval_hours": 48,
     "mode": "near-real-time",
-    "records": 256,
-    "events": 177,
+    "records": 257,
+    "events": 178,
     "reports": 79,
     "imported_records": 104,
     "import_files_scanned": 2,
@@ -25,8 +25,8 @@
       "url": "https://infeksiemerging.kemkes.go.id/",
       "note": "Weekly update dan spot report publik; diperlakukan sebagai publikasi, bukan angka kasus terstruktur.",
       "status": "live",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
-      "records": 31,
+      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "records": 30,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "url": "https://www.kemkes.go.id/id/category/profil-kesehatan",
       "note": "Publikasi tahunan resmi; ditampilkan sebagai referensi dan tidak menaikkan KPI kejadian/kasus.",
       "status": "live",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 1,
       "error": null
     },
@@ -51,7 +51,7 @@
       "url": "https://awr.ditjenpkh.pertanian.go.id/sitreps/",
       "note": "SITREPS bulanan 11 penyakit prioritas; kejadian telah dikonfirmasi sebagai diagnosis definitif (DX). Snapshot resmi terakhir dipertahankan bila proteksi situs menolak klien otomatis.",
       "status": "stale",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 14,
       "error": "SourceFetchError: Halaman AWR tidak dapat dibaca otomatis (kemungkinan proteksi Cloudflare); snapshot resmi terakhir dipertahankan."
     },
@@ -64,7 +64,7 @@
       "url": "https://www.bps.go.id/id/publication/2025/12/12/7d17daec8d62c852fc354945/profil-statistik-kesehatan-2025.html",
       "note": "Publikasi tahunan berbasis Susenas Maret 2025; referensi statistik, bukan feed kejadian wabah.",
       "status": "live",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 1,
       "error": null
     },
@@ -116,8 +116,8 @@
       "url": "https://www.who.int/southeastasia/outbreaks-and-emergencies/surveillance-and-alert/sear-epi-bulletins",
       "note": "Buletin regional ditampilkan sebagai publikasi; ekstraksi angka tabel belum dilakukan.",
       "status": "live",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
-      "records": 24,
+      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "records": 25,
       "error": null
     },
     {
@@ -155,8 +155,8 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news",
       "note": "Diambil dari API publik WHO dan dipetakan pada centroid negara bila lokasi lebih rinci tidak tersedia.",
       "status": "live",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
-      "records": 57,
+      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "records": 58,
       "error": null
     },
     {
@@ -168,7 +168,7 @@
       "url": "https://www.gdeltproject.org/",
       "note": "Judul disaring untuk nama penyakit dan indikator kejadian; semua rekaman tetap berstatus rumor/verifikasi, dan negara hanya dipetakan bila disebut dalam judul.",
       "status": "stale",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 24,
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
@@ -271,7 +271,7 @@
       "access_level": "public",
       "url": "https://www.abc.net.au/news/rural/2026-01-22/cattle-industry-cautious-lumpy-skin-disease-reaches-bali/106256000",
       "status": "imported",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -284,7 +284,7 @@
       "access_level": "public",
       "url": "https://en.antaranews.com/news/375693/indonesia-seeks-woah-recognition-on-fmd-free-zones-without-vaccination",
       "status": "imported",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -297,7 +297,7 @@
       "access_level": "public",
       "url": "https://www.balipost.com/news/2024/04/01/394276/ASF-Masuk-Bali,Satu-Sampel...html",
       "status": "imported",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -310,7 +310,7 @@
       "access_level": "public",
       "url": "https://fao.org/animal-health/situation-updates/asf-in-asia-pacific/en",
       "status": "imported",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -323,7 +323,7 @@
       "access_level": "public",
       "url": "https://fao.org/animal-health/situation-updates/asf-in-asia-pacific/en",
       "status": "imported",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -336,7 +336,7 @@
       "access_level": "public",
       "url": "https://www.kemkes.go.id/id/profil-kesehatan-indonesia-2024",
       "status": "imported",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 95,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -349,7 +349,7 @@
       "access_level": "public",
       "url": "https://link.springer.com/article/10.1007/s11250-024-04067-y",
       "status": "imported",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -362,7 +362,7 @@
       "access_level": "public",
       "url": "https://bali.tribunnews.com/bali/598286/distan-bali-tanggapi-puluhan-ekor-babi-mati-mendadak-sebut-asf-telah-jadi-penyakit-endemis-di-bali",
       "status": "imported",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -375,7 +375,7 @@
       "access_level": "public",
       "url": "https://www.wrlfmd.org/sites/world/files/quick_media/WOAH-FAO%20FMD%20Ref%20Lab%20Report%20Jan-Mar%202026%20%20v3.pdf",
       "status": "imported",
-      "last_checked": "2026-12-04T01:09:16.526741Z",
+      "last_checked": "2026-12-05T07:56:14.956910Z",
       "records": 2,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -401,10 +401,10 @@
         "Asia-Pacific",
         "Global"
       ],
-      "published": "2026-12-04T05:00:00Z",
+      "published": "2026-12-05T05:00:00Z",
       "onset": null,
-      "reported": "2026-12-04T05:00:00Z",
-      "updated": "2026-12-04T05:00:00Z",
+      "reported": "2026-12-05T05:00:00Z",
+      "updated": "2026-12-05T05:00:00Z",
       "evidence": "confirmed",
       "response": "Publikasi berkala",
       "changed24h": true,
@@ -438,6 +438,58 @@
       "summary": null
     },
     {
+      "id": "who-don-9fe84c7faac0",
+      "record_type": "event",
+      "disease": "Ebola virus disease",
+      "disease_groups": [
+        "Zoonosis/EID"
+      ],
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "location": "Democratic Republic of the Congo",
+      "iso3": "COD",
+      "lat": -4.04,
+      "lon": 21.76,
+      "location_precision": "country",
+      "scopes": [
+        "Global"
+      ],
+      "published": "2026-12-04T20:27:07Z",
+      "onset": null,
+      "reported": "2026-12-04T20:27:07Z",
+      "updated": "2026-12-04T20:29:23Z",
+      "evidence": "confirmed",
+      "response": "Monitoring resmi",
+      "changed24h": true,
+      "changeType": "Konfirmasi/pembaruan resmi",
+      "change": "WHO Disease Outbreak News diterbitkan atau diperbarui.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "WHO Disease Outbreak News",
+      "source_id": "who-don",
+      "source_url": "https://www.who.int/2026-DON632",
+      "verification": "Sumber resmi WHO; koordinat menggunakan centroid negara.",
+      "economic": null,
+      "summary": "Since the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and sustained, as insecurity continues to rise in areas experiencing the outbreak. As of 2 December 2026, 12 550 confirmed cases, including 6209 confirmed deaths (crude case fatality ratio: 49.5%) and 3512 recoveries, had been reported across 69 health zones and 249 health areas in eight provinces. There is currently active transmission in 44 "
+    },
+    {
       "id": "who-don-14d2ea6e8b7b",
       "record_type": "event",
       "disease": "Dengue",
@@ -459,7 +511,7 @@
       "updated": "2026-12-03T16:27:30Z",
       "evidence": "confirmed",
       "response": "Monitoring resmi",
-      "changed24h": true,
+      "changed24h": false,
       "changeType": "Konfirmasi/pembaruan resmi",
       "change": "WHO Disease Outbreak News diterbitkan atau diperbarui.",
       "human": {
@@ -488,6 +540,60 @@
       "verification": "Sumber resmi WHO; koordinat menggunakan centroid negara.",
       "economic": null,
       "summary": "Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been reported in several WHO Regions, including in previously unaffected areas. The expanded distribution of competent Aedes mosquito vectors is also creating conditions favourable for the spread of these diseases across a wider geographic area. In addition to the environmental, climatic, ecological and social factors that contribute to arboviral "
+    },
+    {
+      "id": "who-sear-60007bb5d70f",
+      "record_type": "report",
+      "disease": "Epidemiological bulletin",
+      "disease_groups": [
+        "Zoonosis/EID"
+      ],
+      "title": "24th edition, Epidemiological Bulletin WHO Health Emergencies Programme WHO Regional Office for South-East...",
+      "location": "WHO South-East Asia Region",
+      "iso3": null,
+      "lat": null,
+      "lon": null,
+      "location_precision": "unknown",
+      "scopes": [
+        "ASEAN",
+        "Asia-Pacific",
+        "Global"
+      ],
+      "published": "2026-12-02T05:00:00Z",
+      "onset": null,
+      "reported": "2026-12-02T05:00:00Z",
+      "updated": "2026-12-02T05:00:00Z",
+      "evidence": "confirmed",
+      "response": "Buletin regional",
+      "changed24h": false,
+      "changeType": "Buletin baru",
+      "change": "Buletin epidemiologi regional WHO diterbitkan.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "WHO SEARO • Epidemiological Bulletin",
+      "source_id": "who-sear",
+      "source_url": "https://iris.who.int/server/api/core/bitstreams/5e5fb024-d0c2-4dd8-8832-6a6ea343828c/content",
+      "verification": "Publikasi resmi WHO Regional Office for South-East Asia.",
+      "economic": null,
+      "summary": null
     },
     {
       "id": "kemkes-weekly-64967adb0a4e",
@@ -8768,58 +8874,6 @@
       "verification": "Sumber resmi WHO; koordinat menggunakan centroid negara.",
       "economic": null,
       "summary": "On 15 November 2025, WHO was notified of the 71st confirmed human case with influenza A(H5) since early 2024 in the United States of America— the first human case reported in the United States of America since February 2025. On 20 November, U.S. Centers for Disease Control and Prevention (CDC) laboratory sequencing verified the virus as influenza A(H5N5), representing the first globally reported human case caused by an influenza A(H5N5) virus. The investigation by health authorities in the United States of America is ongoing. Contact tracing identified no further cases amongst contacts, and th"
-    },
-    {
-      "id": "kemkes-spot-b96571b814a5",
-      "record_type": "report",
-      "disease": "MERS",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "Kasus MERS di Perancis",
-      "location": "France",
-      "iso3": "FRA",
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2025-12-05T05:00:00Z",
-      "onset": null,
-      "reported": "2025-12-05T05:00:00Z",
-      "updated": "2025-12-05T05:00:00Z",
-      "evidence": "confirmed",
-      "response": "Publikasi kewaspadaan",
-      "changed24h": false,
-      "changeType": "Publikasi baru",
-      "change": "Spot report Kemenkes dipublikasikan.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "Kemenkes RI • Infeksi Emerging",
-      "source_id": "kemkes-infem",
-      "source_url": "https://infeksiemerging.kemkes.go.id/spot-report/kasus-mers-di-perancis",
-      "verification": "Publikasi resmi Kemenkes; bukan feed angka kasus terstruktur.",
-      "economic": null,
-      "summary": null
     },
     {
       "id": "fmd-idn-2025-zoning",
