@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "generated_at": "2026-12-05T07:56:14.956910Z",
+    "generated_at": "2026-12-07T08:24:48.333904Z",
     "update_interval_hours": 48,
     "mode": "near-real-time",
-    "records": 257,
-    "events": 178,
+    "records": 255,
+    "events": 176,
     "reports": 79,
     "imported_records": 104,
     "import_files_scanned": 2,
     "import_validation_errors": 0,
     "import_validation_warnings": 0,
     "method_note": "Official records and open media signals are stored separately; unknown counts remain null.",
-    "tads_records": 93,
-    "tads_confirmed": 76,
+    "tads_records": 92,
+    "tads_confirmed": 75,
     "tads_rumor": 17
   },
   "sources": [
@@ -25,7 +25,7 @@
       "url": "https://infeksiemerging.kemkes.go.id/",
       "note": "Weekly update dan spot report publik; diperlakukan sebagai publikasi, bukan angka kasus terstruktur.",
       "status": "live",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 30,
       "error": null
     },
@@ -38,7 +38,7 @@
       "url": "https://www.kemkes.go.id/id/category/profil-kesehatan",
       "note": "Publikasi tahunan resmi; ditampilkan sebagai referensi dan tidak menaikkan KPI kejadian/kasus.",
       "status": "live",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 1,
       "error": null
     },
@@ -51,7 +51,7 @@
       "url": "https://awr.ditjenpkh.pertanian.go.id/sitreps/",
       "note": "SITREPS bulanan 11 penyakit prioritas; kejadian telah dikonfirmasi sebagai diagnosis definitif (DX). Snapshot resmi terakhir dipertahankan bila proteksi situs menolak klien otomatis.",
       "status": "stale",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 14,
       "error": "SourceFetchError: Halaman AWR tidak dapat dibaca otomatis (kemungkinan proteksi Cloudflare); snapshot resmi terakhir dipertahankan."
     },
@@ -64,7 +64,7 @@
       "url": "https://www.bps.go.id/id/publication/2025/12/12/7d17daec8d62c852fc354945/profil-statistik-kesehatan-2025.html",
       "note": "Publikasi tahunan berbasis Susenas Maret 2025; referensi statistik, bukan feed kejadian wabah.",
       "status": "live",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 1,
       "error": null
     },
@@ -116,7 +116,7 @@
       "url": "https://www.who.int/southeastasia/outbreaks-and-emergencies/surveillance-and-alert/sear-epi-bulletins",
       "note": "Buletin regional ditampilkan sebagai publikasi; ekstraksi angka tabel belum dilakukan.",
       "status": "live",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 25,
       "error": null
     },
@@ -155,8 +155,8 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news",
       "note": "Diambil dari API publik WHO dan dipetakan pada centroid negara bila lokasi lebih rinci tidak tersedia.",
       "status": "live",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
-      "records": 58,
+      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "records": 56,
       "error": null
     },
     {
@@ -168,7 +168,7 @@
       "url": "https://www.gdeltproject.org/",
       "note": "Judul disaring untuk nama penyakit dan indikator kejadian; semua rekaman tetap berstatus rumor/verifikasi, dan negara hanya dipetakan bila disebut dalam judul.",
       "status": "stale",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 24,
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
@@ -271,7 +271,7 @@
       "access_level": "public",
       "url": "https://www.abc.net.au/news/rural/2026-01-22/cattle-industry-cautious-lumpy-skin-disease-reaches-bali/106256000",
       "status": "imported",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -284,7 +284,7 @@
       "access_level": "public",
       "url": "https://en.antaranews.com/news/375693/indonesia-seeks-woah-recognition-on-fmd-free-zones-without-vaccination",
       "status": "imported",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -297,7 +297,7 @@
       "access_level": "public",
       "url": "https://www.balipost.com/news/2024/04/01/394276/ASF-Masuk-Bali,Satu-Sampel...html",
       "status": "imported",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -310,7 +310,7 @@
       "access_level": "public",
       "url": "https://fao.org/animal-health/situation-updates/asf-in-asia-pacific/en",
       "status": "imported",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -323,7 +323,7 @@
       "access_level": "public",
       "url": "https://fao.org/animal-health/situation-updates/asf-in-asia-pacific/en",
       "status": "imported",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -336,7 +336,7 @@
       "access_level": "public",
       "url": "https://www.kemkes.go.id/id/profil-kesehatan-indonesia-2024",
       "status": "imported",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 95,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -349,7 +349,7 @@
       "access_level": "public",
       "url": "https://link.springer.com/article/10.1007/s11250-024-04067-y",
       "status": "imported",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -362,7 +362,7 @@
       "access_level": "public",
       "url": "https://bali.tribunnews.com/bali/598286/distan-bali-tanggapi-puluhan-ekor-babi-mati-mendadak-sebut-asf-telah-jadi-penyakit-endemis-di-bali",
       "status": "imported",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -375,7 +375,7 @@
       "access_level": "public",
       "url": "https://www.wrlfmd.org/sites/world/files/quick_media/WOAH-FAO%20FMD%20Ref%20Lab%20Report%20Jan-Mar%202026%20%20v3.pdf",
       "status": "imported",
-      "last_checked": "2026-12-05T07:56:14.956910Z",
+      "last_checked": "2026-12-07T08:24:48.333904Z",
       "records": 2,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -401,10 +401,10 @@
         "Asia-Pacific",
         "Global"
       ],
-      "published": "2026-12-05T05:00:00Z",
+      "published": "2026-12-07T05:00:00Z",
       "onset": null,
-      "reported": "2026-12-05T05:00:00Z",
-      "updated": "2026-12-05T05:00:00Z",
+      "reported": "2026-12-07T05:00:00Z",
+      "updated": "2026-12-07T05:00:00Z",
       "evidence": "confirmed",
       "response": "Publikasi berkala",
       "changed24h": true,
@@ -459,7 +459,7 @@
       "updated": "2026-12-04T20:29:23Z",
       "evidence": "confirmed",
       "response": "Monitoring resmi",
-      "changed24h": true,
+      "changed24h": false,
       "changeType": "Konfirmasi/pembaruan resmi",
       "change": "WHO Disease Outbreak News diterbitkan atau diperbarui.",
       "human": {
@@ -8768,112 +8768,6 @@
       "verification": "Sumber resmi WHO; koordinat menggunakan centroid negara.",
       "economic": null,
       "summary": "Seasonal influenza (‘the flu’) is an acute respiratory infection caused by influenza viruses that circulate globally and year-round. It can cause illness ranging from mild to severe, sometimes resulting in hospitalization or death. Seasonal influenza activity has increased globally in recent months, with an increased proportion of seasonal influenza A(H3N2) viruses being detected. This rise coincides with the onset of winter in the northern hemisphere and an increase in acute respiratory infections caused by influenza and other respiratory viruses typically observed at this time of year. Altho"
-    },
-    {
-      "id": "who-don-f9476c66b0be",
-      "record_type": "event",
-      "disease": "Mpox",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "Broader transmission of mpox due to clade Ib MPXV – Global situation",
-      "location": "Lokasi belum dipetakan",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2025-12-05T17:52:36Z",
-      "onset": null,
-      "reported": "2025-12-05T17:52:36Z",
-      "updated": "2025-12-07T11:20:03Z",
-      "evidence": "confirmed",
-      "response": "Monitoring resmi",
-      "changed24h": false,
-      "changeType": "Konfirmasi/pembaruan resmi",
-      "change": "WHO Disease Outbreak News diterbitkan atau diperbarui.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "WHO Disease Outbreak News",
-      "source_id": "who-don",
-      "source_url": "https://www.who.int/2025-DON587",
-      "verification": "Sumber resmi WHO; koordinat menggunakan centroid negara.",
-      "economic": null,
-      "summary": "The purpose of this report is to raise awareness about the local transmission of clade Ib monkeypox virus (MPXV) among men who have sex with men (MSM) in countries previously unaffected or to date reporting only cases linked to travel. This report summarizes recent epidemiological developments, response activities, and the associated global public health risk. The second declaration of a public health emergency of international concern (PHEIC) for mpox was lifted on 5 September 2025. As both MPXV clades I and II and their subclades continue to circulate globally, leading to substantial outbrea"
-    },
-    {
-      "id": "who-don-e79e859c7b70",
-      "record_type": "event",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Avian Influenza A(H5N5)- United States of America",
-      "location": "United States",
-      "iso3": "USA",
-      "lat": 37.09,
-      "lon": -95.71,
-      "location_precision": "country",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2025-12-05T17:06:31Z",
-      "onset": null,
-      "reported": "2025-12-05T17:06:31Z",
-      "updated": "2025-12-05T17:06:44Z",
-      "evidence": "confirmed",
-      "response": "Monitoring resmi",
-      "changed24h": false,
-      "changeType": "Konfirmasi/pembaruan resmi",
-      "change": "WHO Disease Outbreak News diterbitkan atau diperbarui.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "WHO Disease Outbreak News",
-      "source_id": "who-don",
-      "source_url": "https://www.who.int/2025-DON590",
-      "verification": "Sumber resmi WHO; koordinat menggunakan centroid negara.",
-      "economic": null,
-      "summary": "On 15 November 2025, WHO was notified of the 71st confirmed human case with influenza A(H5) since early 2024 in the United States of America— the first human case reported in the United States of America since February 2025. On 20 November, U.S. Centers for Disease Control and Prevention (CDC) laboratory sequencing verified the virus as influenza A(H5N5), representing the first globally reported human case caused by an influenza A(H5N5) virus. The investigation by health authorities in the United States of America is ongoing. Contact tracing identified no further cases amongst contacts, and th"
     },
     {
       "id": "fmd-idn-2025-zoning",
