@@ -1,19 +1,19 @@
 {
   "metadata": {
-    "generated_at": "2026-12-07T08:24:48.333904Z",
+    "generated_at": "2026-12-09T11:34:16.676365Z",
     "update_interval_hours": 48,
     "mode": "near-real-time",
-    "records": 255,
-    "events": 176,
-    "reports": 79,
+    "records": 239,
+    "events": 171,
+    "reports": 68,
     "imported_records": 104,
     "import_files_scanned": 2,
     "import_validation_errors": 0,
     "import_validation_warnings": 0,
     "method_note": "Official records and open media signals are stored separately; unknown counts remain null.",
-    "tads_records": 92,
+    "tads_records": 79,
     "tads_confirmed": 75,
-    "tads_rumor": 17
+    "tads_rumor": 4
   },
   "sources": [
     {
@@ -25,8 +25,8 @@
       "url": "https://infeksiemerging.kemkes.go.id/",
       "note": "Weekly update dan spot report publik; diperlakukan sebagai publikasi, bukan angka kasus terstruktur.",
       "status": "live",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
-      "records": 30,
+      "last_checked": "2026-12-09T11:34:16.676365Z",
+      "records": 32,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "url": "https://www.kemkes.go.id/id/category/profil-kesehatan",
       "note": "Publikasi tahunan resmi; ditampilkan sebagai referensi dan tidak menaikkan KPI kejadian/kasus.",
       "status": "live",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 1,
       "error": null
     },
@@ -51,7 +51,7 @@
       "url": "https://awr.ditjenpkh.pertanian.go.id/sitreps/",
       "note": "SITREPS bulanan 11 penyakit prioritas; kejadian telah dikonfirmasi sebagai diagnosis definitif (DX). Snapshot resmi terakhir dipertahankan bila proteksi situs menolak klien otomatis.",
       "status": "stale",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 14,
       "error": "SourceFetchError: Halaman AWR tidak dapat dibaca otomatis (kemungkinan proteksi Cloudflare); snapshot resmi terakhir dipertahankan."
     },
@@ -64,7 +64,7 @@
       "url": "https://www.bps.go.id/id/publication/2025/12/12/7d17daec8d62c852fc354945/profil-statistik-kesehatan-2025.html",
       "note": "Publikasi tahunan berbasis Susenas Maret 2025; referensi statistik, bukan feed kejadian wabah.",
       "status": "live",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 1,
       "error": null
     },
@@ -116,7 +116,7 @@
       "url": "https://www.who.int/southeastasia/outbreaks-and-emergencies/surveillance-and-alert/sear-epi-bulletins",
       "note": "Buletin regional ditampilkan sebagai publikasi; ekstraksi angka tabel belum dilakukan.",
       "status": "live",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 25,
       "error": null
     },
@@ -155,7 +155,7 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news",
       "note": "Diambil dari API publik WHO dan dipetakan pada centroid negara bila lokasi lebih rinci tidak tersedia.",
       "status": "live",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 56,
       "error": null
     },
@@ -167,10 +167,10 @@
       "access_level": "public",
       "url": "https://www.gdeltproject.org/",
       "note": "Judul disaring untuk nama penyakit dan indikator kejadian; semua rekaman tetap berstatus rumor/verifikasi, dan negara hanya dipetakan bila disebut dalam judul.",
-      "status": "stale",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
-      "records": 24,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "live",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
+      "records": 6,
+      "error": null
     },
     {
       "id": "fao-empres",
@@ -271,7 +271,7 @@
       "access_level": "public",
       "url": "https://www.abc.net.au/news/rural/2026-01-22/cattle-industry-cautious-lumpy-skin-disease-reaches-bali/106256000",
       "status": "imported",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -284,7 +284,7 @@
       "access_level": "public",
       "url": "https://en.antaranews.com/news/375693/indonesia-seeks-woah-recognition-on-fmd-free-zones-without-vaccination",
       "status": "imported",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -297,7 +297,7 @@
       "access_level": "public",
       "url": "https://www.balipost.com/news/2024/04/01/394276/ASF-Masuk-Bali,Satu-Sampel...html",
       "status": "imported",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -310,7 +310,7 @@
       "access_level": "public",
       "url": "https://fao.org/animal-health/situation-updates/asf-in-asia-pacific/en",
       "status": "imported",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -323,7 +323,7 @@
       "access_level": "public",
       "url": "https://fao.org/animal-health/situation-updates/asf-in-asia-pacific/en",
       "status": "imported",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -336,7 +336,7 @@
       "access_level": "public",
       "url": "https://www.kemkes.go.id/id/profil-kesehatan-indonesia-2024",
       "status": "imported",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 95,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -349,7 +349,7 @@
       "access_level": "public",
       "url": "https://link.springer.com/article/10.1007/s11250-024-04067-y",
       "status": "imported",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -362,7 +362,7 @@
       "access_level": "public",
       "url": "https://bali.tribunnews.com/bali/598286/distan-bali-tanggapi-puluhan-ekor-babi-mati-mendadak-sebut-asf-telah-jadi-penyakit-endemis-di-bali",
       "status": "imported",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 1,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -375,7 +375,7 @@
       "access_level": "public",
       "url": "https://www.wrlfmd.org/sites/world/files/quick_media/WOAH-FAO%20FMD%20Ref%20Lab%20Report%20Jan-Mar%202026%20%20v3.pdf",
       "status": "imported",
-      "last_checked": "2026-12-07T08:24:48.333904Z",
+      "last_checked": "2026-12-09T11:34:16.676365Z",
       "records": 2,
       "error": null,
       "note": "Rekaman agregat/de-identifikasi diimpor dari data/import setelah validasi skema dan persetujuan publish=true."
@@ -383,13 +383,65 @@
   ],
   "records": [
     {
-      "id": "kemkes-weekly-de44364f7bc7",
+      "id": "gdelt-bfa5689d9eac",
+      "record_type": "report",
+      "disease": "Nipah",
+      "disease_groups": [
+        "Zoonosis/EID"
+      ],
+      "title": "No fresh cases of Nipah , says Telangana health department",
+      "location": "Lokasi belum teridentifikasi",
+      "iso3": null,
+      "lat": null,
+      "lon": null,
+      "location_precision": "unknown",
+      "scopes": [
+        "Global"
+      ],
+      "published": "2026-12-09T06:30:00Z",
+      "onset": null,
+      "reported": "2026-12-09T06:30:00Z",
+      "updated": "2026-12-09T06:30:00Z",
+      "evidence": "rumor",
+      "response": "Perlu verifikasi",
+      "changed24h": true,
+      "changeType": "Sinyal baru",
+      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "GDELT • thehindubusinessline.com",
+      "source_id": "gdelt",
+      "source_url": "https://www.thehindubusinessline.com/news/national/no-fresh-cases-of-nipah-says-telangana-health-department/article71794281.ece",
+      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
+      "economic": null,
+      "summary": "Bahasa: English; negara media: India."
+    },
+    {
+      "id": "kemkes-weekly-6ae39b5b915a",
       "record_type": "report",
       "disease": "Ringkasan penyakit infeksi emerging",
       "disease_groups": [
         "Zoonosis/EID"
       ],
-      "title": "Perkembangan Situasi Penyakit Infeksi Emerging Minggu Epidemiologi ke-43 Tahun 2026",
+      "title": "Perkembangan Situasi Penyakit Infeksi Emerging Minggu Epidemiologi ke-48 Tahun 2026",
       "location": "Indonesia",
       "iso3": "IDN",
       "lat": null,
@@ -401,10 +453,10 @@
         "Asia-Pacific",
         "Global"
       ],
-      "published": "2026-12-07T05:00:00Z",
+      "published": "2026-12-09T05:00:00Z",
       "onset": null,
-      "reported": "2026-12-07T05:00:00Z",
-      "updated": "2026-12-07T05:00:00Z",
+      "reported": "2026-12-09T05:00:00Z",
+      "updated": "2026-12-09T05:00:00Z",
       "evidence": "confirmed",
       "response": "Publikasi berkala",
       "changed24h": true,
@@ -432,10 +484,274 @@
       "next": null,
       "source": "Kemenkes RI • Infeksi Emerging",
       "source_id": "kemkes-infem",
-      "source_url": "https://infeksiemerging.kemkes.go.id/weekly-update/perkembangan-situasi-penyakit-infeksi-emerging-minggu-epidemiologi-ke-43-tahun-2026",
+      "source_url": "https://infeksiemerging.kemkes.go.id/weekly-update/perkembangan-situasi-penyakit-infeksi-emerging-minggu-epidemiologi-ke-48-tahun-2026",
       "verification": "Publikasi resmi Kemenkes; angka rinci tersedia pada dokumen sumber.",
       "economic": null,
       "summary": null
+    },
+    {
+      "id": "gdelt-3a99bf88171c",
+      "record_type": "event",
+      "disease": "Ebola virus disease",
+      "disease_groups": [
+        "Zoonosis/EID"
+      ],
+      "title": "Nigeria declared Ebola - free , with no new cases since October",
+      "location": "Nigeria",
+      "iso3": "NGA",
+      "lat": 9.08,
+      "lon": 8.68,
+      "location_precision": "country",
+      "scopes": [
+        "Global"
+      ],
+      "published": "2026-12-08T17:15:00Z",
+      "onset": null,
+      "reported": "2026-12-08T17:15:00Z",
+      "updated": "2026-12-08T17:15:00Z",
+      "evidence": "rumor",
+      "response": "Perlu verifikasi",
+      "changed24h": true,
+      "changeType": "Sinyal baru",
+      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "GDELT • nigeriasun.com",
+      "source_id": "gdelt",
+      "source_url": "http://www.nigeriasun.com/news/279490546/nigeria-declared-ebola-free-with-no-new-cases-since-october",
+      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
+      "economic": null,
+      "summary": "Bahasa: English; negara media: Nigeria."
+    },
+    {
+      "id": "kemkes-spot-140d37f7386d",
+      "record_type": "report",
+      "disease": "Nipah",
+      "disease_groups": [
+        "Zoonosis/EID"
+      ],
+      "title": "Suspek Penyakit Virus Nipah di India",
+      "location": "India",
+      "iso3": "IND",
+      "lat": null,
+      "lon": null,
+      "location_precision": "unknown",
+      "scopes": [
+        "Asia-Pacific",
+        "Global"
+      ],
+      "published": "2026-12-08T05:00:00Z",
+      "onset": null,
+      "reported": "2026-12-08T05:00:00Z",
+      "updated": "2026-12-08T05:00:00Z",
+      "evidence": "rumor",
+      "response": "Publikasi kewaspadaan",
+      "changed24h": false,
+      "changeType": "Publikasi baru",
+      "change": "Spot report Kemenkes dipublikasikan.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "Kemenkes RI • Infeksi Emerging",
+      "source_id": "kemkes-infem",
+      "source_url": "https://infeksiemerging.kemkes.go.id/spot-report/suspek-penyakit-virus-nipah-di-india",
+      "verification": "Publikasi resmi Kemenkes; bukan feed angka kasus terstruktur.",
+      "economic": null,
+      "summary": null
+    },
+    {
+      "id": "kemkes-spot-1e6a0c53e60d",
+      "record_type": "report",
+      "disease": "Mpox",
+      "disease_groups": [
+        "Zoonosis/EID"
+      ],
+      "title": "[Rumor] Kasus Konfirmasi Mpox di Bangladesh",
+      "location": "Bangladesh",
+      "iso3": "BGD",
+      "lat": null,
+      "lon": null,
+      "location_precision": "unknown",
+      "scopes": [
+        "Asia-Pacific",
+        "Global"
+      ],
+      "published": "2026-12-07T05:00:00Z",
+      "onset": null,
+      "reported": "2026-12-07T05:00:00Z",
+      "updated": "2026-12-07T05:00:00Z",
+      "evidence": "rumor",
+      "response": "Publikasi kewaspadaan",
+      "changed24h": false,
+      "changeType": "Publikasi baru",
+      "change": "Spot report Kemenkes dipublikasikan.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "Kemenkes RI • Infeksi Emerging",
+      "source_id": "kemkes-infem",
+      "source_url": "https://infeksiemerging.kemkes.go.id/spot-report/kasus-konfirmasi-mpox-di-bangladesh",
+      "verification": "Publikasi resmi Kemenkes; bukan feed angka kasus terstruktur.",
+      "economic": null,
+      "summary": null
+    },
+    {
+      "id": "gdelt-3450fdde3fa1",
+      "record_type": "report",
+      "disease": "Ebola virus disease",
+      "disease_groups": [
+        "Zoonosis/EID"
+      ],
+      "title": "Ebola Vaccine Designed for the Bundibugyo Strain Begins Efficacy Testing in Congo as Confirmed Deaths Pass 6 , 100",
+      "location": "Lokasi belum teridentifikasi",
+      "iso3": null,
+      "lat": null,
+      "lon": null,
+      "location_precision": "unknown",
+      "scopes": [
+        "Global"
+      ],
+      "published": "2026-12-06T16:00:00Z",
+      "onset": null,
+      "reported": "2026-12-06T16:00:00Z",
+      "updated": "2026-12-06T16:00:00Z",
+      "evidence": "rumor",
+      "response": "Perlu verifikasi",
+      "changed24h": false,
+      "changeType": "Sinyal baru",
+      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "GDELT • medicaldaily.com",
+      "source_id": "gdelt",
+      "source_url": "https://www.medicaldaily.com/bundibugyo-ebola-vaccine-efficacy-trial-congo-482074",
+      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
+      "economic": null,
+      "summary": "Bahasa: English; negara media: United States."
+    },
+    {
+      "id": "gdelt-b0dafc1edd9a",
+      "record_type": "report",
+      "disease": "Avian influenza",
+      "disease_groups": [
+        "Penyakit hewan prioritas",
+        "TADs",
+        "Zoonosis/EID"
+      ],
+      "title": "New bird flu cases appear in dairy herds",
+      "location": "Lokasi belum teridentifikasi",
+      "iso3": null,
+      "lat": null,
+      "lon": null,
+      "location_precision": "unknown",
+      "scopes": [
+        "Global"
+      ],
+      "published": "2026-12-06T07:30:00Z",
+      "onset": null,
+      "reported": "2026-12-06T07:30:00Z",
+      "updated": "2026-12-06T07:30:00Z",
+      "evidence": "rumor",
+      "response": "Perlu verifikasi",
+      "changed24h": false,
+      "changeType": "Sinyal baru",
+      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "GDELT • wlj.net",
+      "source_id": "gdelt",
+      "source_url": "https://www.wlj.net/new-bird-flu-cases-appear-in-dairy-herds/",
+      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
+      "economic": null,
+      "summary": "Bahasa: English; negara media: United States."
     },
     {
       "id": "who-don-9fe84c7faac0",
@@ -488,6 +804,114 @@
       "verification": "Sumber resmi WHO; koordinat menggunakan centroid negara.",
       "economic": null,
       "summary": "Since the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and sustained, as insecurity continues to rise in areas experiencing the outbreak. As of 2 December 2026, 12 550 confirmed cases, including 6209 confirmed deaths (crude case fatality ratio: 49.5%) and 3512 recoveries, had been reported across 69 health zones and 249 health areas in eight provinces. There is currently active transmission in 44 "
+    },
+    {
+      "id": "gdelt-eb65d155781d",
+      "record_type": "report",
+      "disease": "Rabies",
+      "disease_groups": [
+        "Penyakit hewan prioritas",
+        "TADs",
+        "Zoonosis/EID"
+      ],
+      "title": "Two Skunks Test Positive for Rabies After Incidents Near West End in Moore County",
+      "location": "Lokasi belum teridentifikasi",
+      "iso3": null,
+      "lat": null,
+      "lon": null,
+      "location_precision": "unknown",
+      "scopes": [
+        "Global"
+      ],
+      "published": "2026-12-04T01:30:00Z",
+      "onset": null,
+      "reported": "2026-12-04T01:30:00Z",
+      "updated": "2026-12-04T01:30:00Z",
+      "evidence": "rumor",
+      "response": "Perlu verifikasi",
+      "changed24h": false,
+      "changeType": "Sinyal baru",
+      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "GDELT • foxy99.com",
+      "source_id": "gdelt",
+      "source_url": "https://foxy99.com/2026/12/03/two-skunks-test-positive-for-rabies-after-incidents-near-west-end-in-moore-county/",
+      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
+      "economic": null,
+      "summary": "Bahasa: English; negara media: United States."
+    },
+    {
+      "id": "gdelt-945a1227e025",
+      "record_type": "report",
+      "disease": "Rabies",
+      "disease_groups": [
+        "Penyakit hewan prioritas",
+        "TADs",
+        "Zoonosis/EID"
+      ],
+      "title": "Two Skunks Test Positive for Rabies After Incidents Near West End in Moore County",
+      "location": "Lokasi belum teridentifikasi",
+      "iso3": null,
+      "lat": null,
+      "lon": null,
+      "location_precision": "unknown",
+      "scopes": [
+        "Global"
+      ],
+      "published": "2026-12-03T21:30:00Z",
+      "onset": null,
+      "reported": "2026-12-03T21:30:00Z",
+      "updated": "2026-12-03T21:30:00Z",
+      "evidence": "rumor",
+      "response": "Perlu verifikasi",
+      "changed24h": false,
+      "changeType": "Sinyal baru",
+      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
+      "human": {
+        "suspected": null,
+        "confirmed": null,
+        "deaths": null
+      },
+      "animal": {
+        "outbreaks": null,
+        "sick": null,
+        "deaths": null,
+        "culled": null,
+        "species": null
+      },
+      "lab": {
+        "result": null,
+        "method": null,
+        "name": null
+      },
+      "actions": null,
+      "pic": null,
+      "next": null,
+      "source": "GDELT • sunny943.com",
+      "source_id": "gdelt",
+      "source_url": "https://sunny943.com/2026/12/03/two-skunks-test-positive-for-rabies-after-incidents-near-west-end-in-moore-county/",
+      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
+      "economic": null,
+      "summary": "Bahasa: English; negara media: United States."
     },
     {
       "id": "who-don-14d2ea6e8b7b",
@@ -2448,215 +2872,6 @@
       "access_level": "public"
     },
     {
-      "id": "gdelt-b842aaad43ee",
-      "record_type": "event",
-      "disease": "Ebola virus disease",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "എബോള വ്യാപനം അതിവേഗം പടരുന്നു ; പുതിയ മേഖലകളിൽ സ്ഥിരീകരിച്ചു | Ebola Outbreak Spreads Rapidly to New Areas in DR Congo",
-      "location": "Democratic Republic of the Congo",
-      "iso3": "COD",
-      "lat": -4.04,
-      "lon": 21.76,
-      "location_precision": "country",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-30T13:00:00Z",
-      "onset": null,
-      "reported": "2026-08-30T13:00:00Z",
-      "updated": "2026-08-30T13:00:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": true,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • mathrubhumi.com",
-      "source_id": "gdelt",
-      "source_url": "https://www.mathrubhumi.com/health/news/ebola-outbreak-dr-congo-fastest-spread-tps45n7z",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: Malayalam; negara media: India."
-    },
-    {
-      "id": "gdelt-de693a27f7bf",
-      "record_type": "report",
-      "disease": "Leptospirosis",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "Leptospirosis cases expected to decline at Manila hospital",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-29T16:45:00Z",
-      "onset": null,
-      "reported": "2026-08-29T16:45:00Z",
-      "updated": "2026-08-29T16:45:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • philstar.com",
-      "source_id": "gdelt",
-      "source_url": "https://www.philstar.com/nation/2026/08/30/2552686/leptospirosis-cases-expected-decline-manila-hospital",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Philippines."
-    },
-    {
-      "id": "gdelt-1221d611b702",
-      "record_type": "report",
-      "disease": "Leptospirosis",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "Leptospirosis cases seen surging in next 2 weeks",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-29T08:15:00Z",
-      "onset": null,
-      "reported": "2026-08-29T08:15:00Z",
-      "updated": "2026-08-29T08:15:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • sunstar.com.ph",
-      "source_id": "gdelt",
-      "source_url": "https://www.sunstar.com.ph/manila/leptospirosis-cases-seen-surging-in-next-2-weeks",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Philippines."
-    },
-    {
-      "id": "gdelt-0ad884f1508e",
-      "record_type": "report",
-      "disease": "African Swine Fever (ASF)",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs"
-      ],
-      "title": "Croatia lifts part of African swine fever restriction zones as outbreak eases - Xinhua",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-28T15:45:00Z",
-      "onset": null,
-      "reported": "2026-08-28T15:45:00Z",
-      "updated": "2026-08-28T15:45:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • english.news.cn",
-      "source_id": "gdelt",
-      "source_url": "https://english.news.cn/africa/20260828/e8f22513aef943daba885289e204d6b0/c.html",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: —."
-    },
-    {
       "id": "who-don-d4e01078e749",
       "record_type": "event",
       "disease": "Ebola virus disease",
@@ -2707,1077 +2922,6 @@
       "verification": "Sumber resmi WHO; koordinat menggunakan centroid negara.",
       "economic": null,
       "summary": "Since the last Disease Outbreak News was published on 14 August 2026, the outbreak has spread from 54 to 60 health zones. The number of affected provinces stands at six out of 26 provinces of the country: Bas-Uélé, Haut-Uélé, Ituri, North Kivu, South Kivu, and Tshopo. Six additional health zones reported cases since the last update - Ganga and Viadana health zones in Bas-Uélé province, Biena, Manguredjipa, and Mutwanga in North Kivu, and Tshopo health zone in Tshopo province. As of 26 August 2026, a total of 5794 confirmed cases, including 2786 deaths, have been reported, corresponding to a cr"
-    },
-    {
-      "id": "gdelt-efe1c5dabe2a",
-      "record_type": "report",
-      "disease": "African Swine Fever (ASF)",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs"
-      ],
-      "title": "Nagaland : African Swine Fever Confirmed in Three Villages of Kohima",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-28T11:30:00Z",
-      "onset": null,
-      "reported": "2026-08-28T11:30:00Z",
-      "updated": "2026-08-28T11:30:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • sentinelassam.com",
-      "source_id": "gdelt",
-      "source_url": "https://www.sentinelassam.com/breakingnews/nagaland-african-swine-fever-confirmed-in-three-villages-of-kohima",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: India."
-    },
-    {
-      "id": "gdelt-1ca9b43eaabe",
-      "record_type": "report",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "1st H5N1 bird flu case reported in Australian dolphin",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-28T07:15:00Z",
-      "onset": null,
-      "reported": "2026-08-28T07:15:00Z",
-      "updated": "2026-08-28T07:15:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • bignewsnetwork.com",
-      "source_id": "gdelt",
-      "source_url": "http://www.bignewsnetwork.com/news/279270697/1st-h5n1-bird-flu-case-reported-in-australian-dolphin",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: United States."
-    },
-    {
-      "id": "gdelt-332218e92492",
-      "record_type": "report",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Callala Bay : H5N1 bird flu detected as more cases emerge in NSW | Milton Ulladulla Times",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-28T04:30:00Z",
-      "onset": null,
-      "reported": "2026-08-28T04:30:00Z",
-      "updated": "2026-08-28T04:30:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • ulladullatimes.com.au",
-      "source_id": "gdelt",
-      "source_url": "https://www.ulladullatimes.com.au/story/9339190/callala-bay-h5n1-bird-flu-detected-as-more-cases-emerge-in-nsw/",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Australia."
-    },
-    {
-      "id": "gdelt-2b0cb00f331d",
-      "record_type": "report",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Callala Bay : H5N1 bird flu detected as more cases emerge in NSW | South Coast Register",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-28T02:00:00Z",
-      "onset": null,
-      "reported": "2026-08-28T02:00:00Z",
-      "updated": "2026-08-28T02:00:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • southcoastregister.com.au",
-      "source_id": "gdelt",
-      "source_url": "https://www.southcoastregister.com.au/story/9339190/callala-bay-h5n1-bird-flu-detected-as-more-cases-emerge-in-nsw/",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Australia."
-    },
-    {
-      "id": "gdelt-1a5f4db1a3d9",
-      "record_type": "event",
-      "disease": "Ebola virus disease",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "Ebola outbreak officially ends in Uganda as CEPI announces new vaccine candidate",
-      "location": "Uganda",
-      "iso3": "UGA",
-      "lat": 1.37,
-      "lon": 32.29,
-      "location_precision": "country",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-28T00:30:00Z",
-      "onset": null,
-      "reported": "2026-08-28T00:30:00Z",
-      "updated": "2026-08-28T00:30:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • cidrap.umn.edu",
-      "source_id": "gdelt",
-      "source_url": "https://www.cidrap.umn.edu/ebola/ebola-outbreak-officially-ends-uganda-cepi-announces-new-vaccine-candidate",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: United States."
-    },
-    {
-      "id": "gdelt-dd7b85ae71d5",
-      "record_type": "report",
-      "disease": "Foot-and-Mouth Disease (FMD/PMK)",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs"
-      ],
-      "title": "NKY boy hospitalized with staph infection after hand , foot and mouth disease",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-28T00:15:00Z",
-      "onset": null,
-      "reported": "2026-08-28T00:15:00Z",
-      "updated": "2026-08-28T00:15:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • fox19.com",
-      "source_id": "gdelt",
-      "source_url": "https://www.fox19.com/2026/08/27/nky-boy-hospitalized-with-staph-infection-after-hand-foot-mouth-disease/",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: United States."
-    },
-    {
-      "id": "gdelt-c633e9d89728",
-      "record_type": "report",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Illawarra residents urged to be wise after H5 bird flu confirmed | South Coast Register",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-27T11:15:00Z",
-      "onset": null,
-      "reported": "2026-08-27T11:15:00Z",
-      "updated": "2026-08-27T11:15:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • southcoastregister.com.au",
-      "source_id": "gdelt",
-      "source_url": "https://www.southcoastregister.com.au/story/9338693/illawarra-residents-urged-to-be-wise-after-h5-bird-flu-confirmed/",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Australia."
-    },
-    {
-      "id": "gdelt-9c150780439a",
-      "record_type": "report",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Illawarra residents urged to be wise after H5 bird flu confirmed | Illawarra Mercury",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-27T07:45:00Z",
-      "onset": null,
-      "reported": "2026-08-27T07:45:00Z",
-      "updated": "2026-08-27T07:45:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • illawarramercury.com.au",
-      "source_id": "gdelt",
-      "source_url": "https://www.illawarramercury.com.au/story/9338693/illawarra-residents-urged-to-be-wise-after-h5-bird-flu-confirmed/",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Australia."
-    },
-    {
-      "id": "gdelt-571f0378a122",
-      "record_type": "report",
-      "disease": "Mpox",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "Mpox is back – and in new countries . How this outbreak can be contained",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-26T11:30:00Z",
-      "onset": null,
-      "reported": "2026-08-26T11:30:00Z",
-      "updated": "2026-08-26T11:30:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • theguardian.com",
-      "source_id": "gdelt",
-      "source_url": "https://www.theguardian.com/global-development/2026/aug/26/global-health-mpox-outbreak-explainer-children",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: United Kingdom."
-    },
-    {
-      "id": "gdelt-e9256670f5a6",
-      "record_type": "event",
-      "disease": "Mpox",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "Taiwan records first domestic cases of Mpox clade Ib strain",
-      "location": "Taiwan",
-      "iso3": "TWN",
-      "lat": 23.7,
-      "lon": 120.96,
-      "location_precision": "country",
-      "scopes": [
-        "Asia-Pacific",
-        "Global"
-      ],
-      "published": "2026-08-26T07:45:00Z",
-      "onset": null,
-      "reported": "2026-08-26T07:45:00Z",
-      "updated": "2026-08-26T07:45:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • focustaiwan.tw",
-      "source_id": "gdelt",
-      "source_url": "https://focustaiwan.tw/society/202608260014",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Taiwan."
-    },
-    {
-      "id": "gdelt-d6b6eb0f3afa",
-      "record_type": "report",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Serious warning for Aussie wildlife as suspected bird flu case detected in red fox in Adelaide",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-26T07:00:00Z",
-      "onset": null,
-      "reported": "2026-08-26T07:00:00Z",
-      "updated": "2026-08-26T07:00:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • perthnow.com.au",
-      "source_id": "gdelt",
-      "source_url": "https://www.perthnow.com.au/news/serious-warning-for-aussie-wildlife-as-suspected-bird-flu-case-detected-in-red-fox-in-adelaide-c-22780428",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Australia."
-    },
-    {
-      "id": "gdelt-16b0822f4086",
-      "record_type": "report",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Illawarra bird flu : Windang tern tests positive for H5 strain | South Coast Register",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-26T06:30:00Z",
-      "onset": null,
-      "reported": "2026-08-26T06:30:00Z",
-      "updated": "2026-08-26T06:30:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • southcoastregister.com.au",
-      "source_id": "gdelt",
-      "source_url": "https://www.southcoastregister.com.au/story/9337845/illawarra-bird-flu-windang-tern-tests-positive-for-h5-strain/",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Australia."
-    },
-    {
-      "id": "gdelt-9f1a71b2db70",
-      "record_type": "report",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Illawarra bird flu : Windang tern tests positive for H5 strain | Southern Highland News",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-26T05:45:00Z",
-      "onset": null,
-      "reported": "2026-08-26T05:45:00Z",
-      "updated": "2026-08-26T05:45:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • southernhighlandnews.com.au",
-      "source_id": "gdelt",
-      "source_url": "https://www.southernhighlandnews.com.au/story/9337845/illawarra-bird-flu-windang-tern-tests-positive-for-h5-strain/",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Australia."
-    },
-    {
-      "id": "gdelt-cc4be0a1cc6e",
-      "record_type": "report",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Dr Vere Nicholson : Avian flu outbreak threatens wildlife extinction | Bay Post - Moruya Examiner",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-26T04:15:00Z",
-      "onset": null,
-      "reported": "2026-08-26T04:15:00Z",
-      "updated": "2026-08-26T04:15:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • batemansbaypost.com.au",
-      "source_id": "gdelt",
-      "source_url": "https://www.batemansbaypost.com.au/story/9337301/dr-vere-nicholson-avian-flu-outbreak-threatens-wildlife-extinction/",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Australia."
-    },
-    {
-      "id": "gdelt-e9e9b6be3aaf",
-      "record_type": "event",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "Australia confirms first H5N1 bird flu case in local mammal",
-      "location": "Australia",
-      "iso3": "AUS",
-      "lat": -25.27,
-      "lon": 133.78,
-      "location_precision": "country",
-      "scopes": [
-        "Asia-Pacific",
-        "Global"
-      ],
-      "published": "2026-08-24T22:15:00Z",
-      "onset": null,
-      "reported": "2026-08-24T22:15:00Z",
-      "updated": "2026-08-24T22:15:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • yahoo.com",
-      "source_id": "gdelt",
-      "source_url": "https://www.yahoo.com/news/articles/australia-confirms-first-h5n1-bird-031307194.html",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: United States."
-    },
-    {
-      "id": "gdelt-130d56bea449",
-      "record_type": "report",
-      "disease": "Leptospirosis",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "Leptospirosis cases surge ; NKTI now full",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-24T16:30:00Z",
-      "onset": null,
-      "reported": "2026-08-24T16:30:00Z",
-      "updated": "2026-08-24T16:30:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • philstar.com",
-      "source_id": "gdelt",
-      "source_url": "https://www.philstar.com/nation/2026/08/25/2551586/leptospirosis-cases-surge-nkti-now-full",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Philippines."
-    },
-    {
-      "id": "gdelt-998ed4f70002",
-      "record_type": "report",
-      "disease": "Leptospirosis",
-      "disease_groups": [
-        "Zoonosis/EID"
-      ],
-      "title": "Manila Bulletin - Over 4 , 000 leptospirosis cases logged , 37 % lower than last year DOH",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-24T14:45:00Z",
-      "onset": null,
-      "reported": "2026-08-24T14:45:00Z",
-      "updated": "2026-08-24T14:45:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • mb.com.ph",
-      "source_id": "gdelt",
-      "source_url": "https://mb.com.ph/2026/08/24/over-4000-leptospirosis-cases-logged-37-lower-than-last-yeardoh",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Philippines."
-    },
-    {
-      "id": "gdelt-16c57f1c9181",
-      "record_type": "report",
-      "disease": "African Swine Fever (ASF)",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs"
-      ],
-      "title": "African Swine Fever Confirmed In Nagaland New Pangsha ; Restrictions Imposed In Noklak",
-      "location": "Lokasi belum teridentifikasi",
-      "iso3": null,
-      "lat": null,
-      "lon": null,
-      "location_precision": "unknown",
-      "scopes": [
-        "Global"
-      ],
-      "published": "2026-08-24T11:15:00Z",
-      "onset": null,
-      "reported": "2026-08-24T11:15:00Z",
-      "updated": "2026-08-24T11:15:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • northeasttoday.in",
-      "source_id": "gdelt",
-      "source_url": "https://northeasttoday.in/northeast/african-swine-fever-confirmed-in-nagalands-new-pangsha-restrictions-imposed-in-noklak/",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: India."
-    },
-    {
-      "id": "gdelt-40ca4aab0125",
-      "record_type": "event",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "South Australia reports 2nd suspected mammal bird flu case in seal",
-      "location": "Australia",
-      "iso3": "AUS",
-      "lat": -25.27,
-      "lon": 133.78,
-      "location_precision": "country",
-      "scopes": [
-        "Asia-Pacific",
-        "Global"
-      ],
-      "published": "2026-08-24T07:30:00Z",
-      "onset": null,
-      "reported": "2026-08-24T07:30:00Z",
-      "updated": "2026-08-24T07:30:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • australianherald.com",
-      "source_id": "gdelt",
-      "source_url": "http://www.australianherald.com/news/279261145/south-australia-reports-2nd-suspected-mammal-bird-flu-case-in-seal",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: Australia."
-    },
-    {
-      "id": "gdelt-b993189f73f6",
-      "record_type": "event",
-      "disease": "Avian influenza",
-      "disease_groups": [
-        "Penyakit hewan prioritas",
-        "TADs",
-        "Zoonosis/EID"
-      ],
-      "title": "South Australia reports 2nd suspected mammal bird flu case in seal",
-      "location": "Australia",
-      "iso3": "AUS",
-      "lat": -25.27,
-      "lon": 133.78,
-      "location_precision": "country",
-      "scopes": [
-        "Asia-Pacific",
-        "Global"
-      ],
-      "published": "2026-08-24T04:45:00Z",
-      "onset": null,
-      "reported": "2026-08-24T04:45:00Z",
-      "updated": "2026-08-24T04:45:00Z",
-      "evidence": "rumor",
-      "response": "Perlu verifikasi",
-      "changed24h": false,
-      "changeType": "Sinyal baru",
-      "change": "Artikel media terdeteksi; belum dianggap kejadian terkonfirmasi.",
-      "human": {
-        "suspected": null,
-        "confirmed": null,
-        "deaths": null
-      },
-      "animal": {
-        "outbreaks": null,
-        "sick": null,
-        "deaths": null,
-        "culled": null,
-        "species": null
-      },
-      "lab": {
-        "result": null,
-        "method": null,
-        "name": null
-      },
-      "actions": null,
-      "pic": null,
-      "next": null,
-      "source": "GDELT • prokerala.com",
-      "source_id": "gdelt",
-      "source_url": "https://www.prokerala.com/news/articles/a1803922.html",
-      "verification": "Sinyal media terbuka; wajib diverifikasi terhadap sumber primer.",
-      "economic": null,
-      "summary": "Bahasa: English; negara media: India."
     },
     {
       "id": "who-don-e8844b5f6fb0",
