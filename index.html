@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b131d">
 <title>Sentinel — Zoonosis &amp; Emerging Infectious Diseases Dashboard</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -309,6 +310,121 @@
  .intel-row { grid-template-columns:84px minmax(0,1fr) 42px; }
 }
 @media(prefers-reduced-motion:reduce){ .map-timeline input { scroll-behavior:auto; } }
+
+
+  /* Sentinel / NIGHT WATCH — a single, high-contrast dark theme. */
+  :root{
+    color-scheme:dark;
+    --color-bg:#0b131d;--color-surface:#13232f;--color-text:#e9f1f5;--color-text-muted:#a4b7c8;
+    --color-border:#314555;--color-border-soft:#223646;
+    --color-brand:#ff765a;--color-brand-hover:#ff9b83;--color-brand-100:#402a2b;
+    --color-kritis:#ff8b7b;--color-kritis-100:#482c2c;
+    --color-tinggi:#ffc179;--color-tinggi-100:#423424;
+    --color-sedang:#f4d56d;--color-sedang-100:#433d26;
+    --color-sinyal:#a0dcb2;--color-sinyal-100:#213c31;
+    --shadow-sm:0 1px 4px #0004;--shadow-md:0 8px 26px #0005;
+  }
+  html {background:#0b131d;scrollbar-color:#476276 #0d1720;}
+  body{background:radial-gradient(ellipse at 18% -22%,#122c3d 0%,#0b131d 53%);color:var(--color-text)}
+  header.top,.sentinel-bar{background:#101e2a;border-bottom-color:#2b4050}
+  .sentinel-bar{min-height:66px}
+  .brand-mark{background:linear-gradient(145deg,#253d4d,#142331);border:1px solid #435b69;box-shadow:0 4px 14px #0004}
+  .brand{color:#f6fbff;letter-spacing:.055em}
+  .brand-sub{color:#92adbb;letter-spacing:.08em;font-weight:600}
+  .sentinel-nav a{color:#9eb2c1}
+  .sentinel-nav a:first-child{color:#ff9b83}
+  .sentinel-nav a:hover,.sentinel-nav a:focus-visible{color:#fff}
+  .refresh-note{color:#adc0cf}
+  .data-health.ready::before{box-shadow:0 0 9px #70bb8c80}
+  .map-view{background:#0b131d;padding-top:12px;}
+  .map-toolbar,.map-workbar,.map-col,.detail-panel,.map-detail{background:#13232f;border-color:#314555;box-shadow:0 4px 16px #0003}
+  .map-toolbar summary{color:#e7f0f6}
+  .map-toolbar .filters{border-top-color:#314555}
+  .map-scope,.map-caption,.map-legend{color:#a9bfcd}
+  .filter-field label,h6{color:#a9becb}
+  .filter-field select{background-color:#192b39;border-color:#3d5362;color:#eaf2f7;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23a4b7c8'/%3E%3C/svg%3E")}
+  .filter-field select option{background:#172735;color:#edf5fa}
+  .filter-field select:focus,.map-toolbar summary:focus-visible,.detail-close:focus-visible{outline:2px solid #75d2ef;outline-offset:2px}
+  button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #7bd3ef;outline-offset:2px}
+  .evidence-chip{background:#1a2e3b;border-color:#385060;color:#b7c9d5}
+  .evidence-chip.on{background:#ff8c72;color:#111d25;border-color:#ff8c72}
+  .btn{background:#ff8c72;color:#131e26}
+  .btn:hover{background:#ffad9a;color:#161d23}
+  .btn-secondary{background:#233947;border-color:#426071;color:#c5e4f0}
+  .btn-secondary:hover{background:#31566b;color:white}
+  .mode-set{background:#0d1c27;border:1px solid #304758}
+  .mode-set button{color:#a8becb}
+  .mode-set button[aria-pressed=true]{background:#294759;color:#def4ff;box-shadow:0 1px 5px #0003}
+  .map-small-btn,.detail-close{background:#1b303f;border-color:#405969;color:#d8e8f0}
+  .map-small-btn:hover,.detail-close:hover{background:#29495b;color:white}
+  .timeline-label{color:#a9c8d9}
+  .map-timeline input{accent-color:#63bddc}
+  .map-caption{color:#95b2c2}
+  #map{background:#111f2a;border-top:1px solid #283e4d}
+  /* Only the base tiles are darkened; marker colors and geographic attribution remain intact. */
+  #map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) saturate(.58) brightness(.84) contrast(.92);}
+  #map .leaflet-control-zoom{border:1px solid #344c5f;box-shadow:0 2px 12px #0009}
+  #map .leaflet-control-zoom a{background:#162936;color:#e7f6fc;border-color:#344c5f}
+  #map .leaflet-control-zoom a:hover{background:#294555}
+  #map .leaflet-control-zoom .leaflet-disabled{color:#6e8494}
+  #map .leaflet-control-attribution{background:#111f2bdc;color:#b5c8d3}
+  #map .leaflet-control-attribution a{color:#a4d9ef}
+  .leaflet-tooltip,.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#152a38;border-color:#476071;color:#ecf6fb;box-shadow:0 5px 18px #0007}
+  .leaflet-tooltip-top:before{border-top-color:#476071}
+  .leaflet-tooltip-bottom:before{border-bottom-color:#476071}
+  .leaflet-tooltip-left:before{border-left-color:#476071}
+  .leaflet-tooltip-right:before{border-right-color:#476071}
+  .map-legend{background:#13232f;border-top-color:#304758}
+  .legend-dot{box-shadow:0 0 0 1px #d9edf64d}
+  .map-cluster-icon span{background:#224a5d;color:#effaff;border-color:#b6e3f4;box-shadow:0 3px 14px #0009}
+  .map-cluster-icon.signal span{background:#346d4b}
+  .map-event-icon{border-color:#f4faff;box-shadow:0 0 0 2px #172735b0,0 2px 10px #0009}
+  .map-density-icon span{color:#f1faff;text-shadow:0 1px 3px #091a28,0 0 5px #091a28}
+  .map-density-icon span.official{background:radial-gradient(circle,#448bbcdd,#3077ab85 36%,#286da500 74%)}
+  .map-density-icon span.unverified{color:#f0fff3;background:radial-gradient(circle,#5ca97be6,#347f4d8c 36%,#347f4d00 74%)}
+  .map-detail{box-shadow:0 8px 35px #0009}
+  .detail-head,.detail-block{border-bottom-color:#294251}
+  .detail-block .kv-row .v{overflow-wrap:anywhere}
+  .location-card{background:#13232f;color:#e2edf2;border-bottom-color:#2b4050}
+  .location-card:hover{background:#213b4a}
+  .location-card small{color:#a5bcc9}
+  .stat-card,.chart-wrap,.pub-list,.import-box,table.registry,.intel-card{background:#13232f;border:1px solid #2e4554}
+  .stat-card .label,.stat-card .sub,.text-muted,.epi-card-sub,.quality-label,.pub-source,.pub-date,.registry th{color:#a3bac9}
+  .stat-card .value{color:#e4f2f6}
+  .stat-card.accent .value{color:#ff9b83}
+  .section-title h2,.epi-head h2{color:#eef6fa}
+  .disclaimer{background:#262c2c;border:1px solid #635a3f;color:#f1dba5}
+  .disclaimer strong{color:#ffe5ad}
+  .tag-brand,.tag-sinyal,.tag-kritis,.tag-tinggi,.tag-sedang{border:1px solid #ffffff14}
+  .tag-tinggi{color:#ffc179}.tag-sedang{color:#f4d56d}
+  .mini-badge{background:#243a49;color:#b9cfda}
+  .chart-track,.intel-track,.trend-track,.rank-track{background:#213646}
+  .intel-card h3{color:#e3f0f5}
+  .intel-card p,.intel-card .text-muted{color:#a0b6c5}
+  .intel-badges .official,.intel-location-btn,.intel-link{color:#8fceef}
+  .intel-badges .unverified{color:#a0dcb2}
+  .intel-track .official{background:#55a8cf}
+  .intel-track .unverified{background:#69b584}
+  .intel-table th{color:#a4bdcb}
+  .intel-table th,.intel-table td,.warning-item{border-bottom-color:#294251;border-top-color:#294251}
+  .warning-count{background:#332e23;border-color:#74623e;color:#f4d99a}
+  #source-health{color:#f0cc85}
+  .epi-shell{background:linear-gradient(155deg,#142a3a,#14232f 80%);border-color:#314b5c;box-shadow:var(--shadow-md)}
+  .epi-kicker{color:#ffab98}
+  .epi-card,.epi-metric{background:#152735;border-color:#304a5a}
+  .epi-card h3,.epi-metric .metric-value{color:#e5f2f8}
+  .epi-metric .metric-note,.epi-metric .metric-label,.trend-year{color:#a6bbcb}
+  .trend-cases,.rank-fill{background:linear-gradient(90deg,#337b9d,#6ec8df)}
+  .quality-item{background:#203747}.quality-score{color:#8ed7ed}
+  .method-note{background:#353124;color:#f6dc9c}
+  .method-note.safe{background:#203b34;color:#aee2bc}
+  .pub-item,.registry th,.registry td{border-bottom-color:#294251}
+  .source-link,.pub-title a{color:#a8d8ef}
+  .source-link:hover,.pub-title a:hover,.link-list a:hover,.intel-link:hover{color:#c9f2ff}
+  .link-list a{color:#9dd9ee}
+  .import-note{background:#382e22;color:#f7c98f}
+  footer.foot{border-top-color:#364d5c}
+  @media(max-width:700px){.map-view{padding-top:8px}}
 
 </style>
 </head>
