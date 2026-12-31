@@ -426,6 +426,74 @@
   footer.foot{border-top-color:#364d5c}
   @media(max-width:700px){.map-view{padding-top:8px}}
 
+
+/* Map-first command centre: chrome and data are floats, not separate rows. */
+header.top{position:sticky;top:0;z-index:900;box-shadow:0 2px 12px #0006}
+#peta,#analisis,#peringatan,#publikasi,#sumber{scroll-margin-top:72px}
+.map-view{position:relative;display:block;height:calc(100svh - 67px);min-height:470px;max-width:none;padding:0!important;margin:0;overflow:hidden;isolation:isolate}
+.map-section{position:absolute;inset:0;display:block;padding:0;margin:0;z-index:0}
+.map-col{height:100%;border:0;border-radius:0;box-shadow:none;position:relative;display:block;overflow:hidden;background:#111f2a}
+#map{position:absolute;inset:0;height:100%;width:100%;border:0;z-index:0}
+#map .leaflet-top.leaflet-left{top:118px;left:8px}
+#map .leaflet-control-attribution{font-size:9px;padding:3px 8px}
+.map-toolbar,.floating-layer-controls,.map-timeline,.map-caption,.legend-float,.map-detail{background:rgba(15,30,42,.94);border:1px solid #45617088;border-radius:12px;box-shadow:0 8px 24px #0005;backdrop-filter:blur(14px)}
+.map-toolbar{position:absolute;top:16px;left:16px;width:min(340px,calc(100% - 32px));z-index:720;overflow:hidden}
+.map-toolbar summary{min-height:46px;padding:12px 14px;gap:10px}
+.map-toolbar summary>span:first-child{font-weight:700;font-size:13px}
+.map-toolbar .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:13px;gap:12px;max-height:min(58vh,490px);overflow:auto}
+.map-toolbar .filter-field{min-width:0}
+.map-toolbar .filter-field select{width:100%;min-width:0;max-width:100%;font-size:12px;padding:9px 23px 9px 9px}
+.map-toolbar .filter-field:last-child{grid-column:1/-1}
+.map-toolbar .filter-field .evidence-toggle{flex-wrap:wrap}
+.map-toolbar .evidence-chip{padding:7px 9px;font-size:11px}
+.map-workbar{display:contents}
+.floating-layer-controls{position:absolute;top:70px;left:16px;padding:4px;display:flex;gap:5px;align-items:center;z-index:680}
+.floating-layer-controls .mode-set{border:0;background:transparent;padding:0}
+.floating-layer-controls .map-small-btn{background:#1e3444;border-color:#3a5767}
+.map-caption{position:absolute;top:16px;right:16px;max-width:min(385px,40%);margin:0;z-index:610;padding:11px 13px;line-height:1.5;color:#c1d9e3;font-size:11px;font-weight:500}
+.map-timeline{position:absolute;left:16px;bottom:21px;z-index:650;width:min(720px,calc(100% - 330px));min-width:0;padding:10px 12px;gap:10px}
+.map-timeline::before{content:"LINIMASA";font:700 10px var(--font-body);letter-spacing:.08em;color:#a7c9da}
+.map-timeline input{min-width:55px;width:100%}
+.timeline-label{min-width:94px}
+.legend-float{position:absolute;bottom:23px;right:16px;z-index:500;width:min(285px,40%);overflow:hidden}
+.legend-float summary{list-style:none;cursor:pointer;font-size:11px;font-weight:700;letter-spacing:.065em;text-transform:uppercase;color:#b3cbd7;min-height:35px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center}
+.legend-float summary::-webkit-details-marker{display:none}
+.legend-float summary::after{content:"+";font-size:14px;color:#80c9e0}
+.legend-float[open] summary::after{content:"−"}
+.legend-float .map-legend{position:relative;border-top:1px solid #2b4454;background:transparent;display:grid;grid-template-columns:1fr;padding:9px 12px 12px;gap:7px;font-size:11px;color:#b0c4d0}
+.legend-float .map-legend .item{gap:8px}
+.legend-float .legend-dot{width:8px;height:8px}
+.map-detail{top:16px;right:16px;bottom:auto;max-height:calc(100% - 76px);width:min(365px,calc(100% - 380px));z-index:800}
+.map-detail .detail-panel{max-height:calc(100svh - 155px);background:#13232f;border-radius:12px}
+.map-section:has(.detail-head) .legend-float,.map-view:has(.detail-head) .map-caption{display:none}
+.map-followup{padding-top:28px}
+@media(max-width:900px){
+ .map-caption{max-width:calc(100% - 380px)}
+ .map-detail{width:min(350px,calc(100% - 380px))}
+ .map-timeline{width:calc(100% - 314px)}
+}
+@media(max-width:700px){
+ header.top{position:sticky}
+ #peta,#analisis,#peringatan,#publikasi,#sumber{scroll-margin-top:100px}
+ .map-view{height:calc(100svh - 93px);min-height:420px}
+ .map-toolbar{top:10px;left:10px;width:calc(100% - 20px)}
+ .map-toolbar summary{min-height:42px;padding:9px 11px}
+ .map-toolbar .filters{max-height:48vh}
+ .floating-layer-controls{top:62px;left:10px;padding:3px;gap:3px}
+ .floating-layer-controls .mode-set button,.floating-layer-controls .map-small-btn{padding:7px 9px;font-size:11px}
+ .map-caption{top:112px;left:10px;right:10px;padding:7px 9px;max-width:none;font-size:10px}
+ #map .leaflet-top.leaflet-left{top:167px;left:3px}
+ .map-timeline{left:10px;right:10px;width:auto;bottom:25px;padding:8px;gap:7px}
+ .map-timeline::before{display:none}
+ .map-timeline .map-small-btn{padding:7px 9px;font-size:11px}
+ .timeline-label{font-size:10px;min-width:85px}
+ .legend-float{right:10px;bottom:81px;width:225px;max-width:calc(100% - 20px)}
+ .legend-float .map-legend{max-height:34vh;overflow:auto;font-size:10.5px}
+ .map-detail{top:auto;left:10px;right:10px;width:auto;bottom:81px;max-height:45vh}
+ .map-detail .detail-panel{max-height:45vh}
+}
+@media(prefers-reduced-motion:reduce){.map-toolbar,.map-timeline,.floating-layer-controls,.legend-float{backdrop-filter:none;background:#142431}}
+
 </style>
 </head>
 <body>
@@ -451,7 +519,7 @@
 <main>
   <section class="map-view" id="peta" aria-label="Peta kejadian penyakit">
     <details class="map-toolbar" id="map-filters">
-      <summary><span>☷ &nbsp;Filter peta</span><span class="map-scope" id="map-scope">Indonesia · 90 hari</span></summary>
+      <summary><span>☷ &nbsp;Filter peta</span><span class="map-scope" id="map-scope">Indonesia · 12 bulan</span></summary>
   <div class="filters">
     <div class="filter-field">
       <label for="f-region">Wilayah</label>
@@ -479,7 +547,7 @@
         <option value="1">24 jam</option>
         <option value="7">7 hari</option>
         <option value="30">30 hari</option>
-        <option value="365">12 bulan</option>
+        <option value="365" selected>12 bulan</option>
         <option value="all">Semua periode (termasuk 2022–2024)</option>
       </select>
     </div>
@@ -510,11 +578,13 @@
   </div>
     </details>
   <div class="map-workbar" aria-label="Kontrol peta dan waktu">
+    <div class="floating-layer-controls">
     <div class="mode-set" role="group" aria-label="Lapisan peta">
       <button type="button" id="mode-markers" aria-pressed="true">● Marker</button>
       <button type="button" id="mode-density" aria-pressed="false">◉ Kepadatan</button>
     </div>
     <button class="map-small-btn" type="button" id="map-reset" title="Kembalikan pusat dan zoom peta">Reset tampilan</button>
+    </div>
     <div id="timeline-controls" class="map-timeline">
       <button class="map-small-btn" type="button" id="timeline-play" aria-label="Putar linimasa">▶ Putar</button>
       <input type="range" id="timeline-range" min="0" max="0" value="0" aria-label="Batas bulan publikasi kumulatif" disabled>
@@ -525,12 +595,12 @@
   <div class="map-section">
     <div class="map-col">
       <div id="map"></div>
-      <div class="map-legend" id="map-legend">
+      <details class="legend-float" id="map-legend-float" open><summary>Legenda peta</summary><div class="map-legend" id="map-legend">
         <div class="item"><span class="legend-dot" style="background:#d93a2b;"></span>Merah — terkonfirmasi dengan kematian</div>
         <div class="item"><span class="legend-dot" style="background:#e58a20;"></span>Jingga — kasus/outbreak terkonfirmasi</div>
         <div class="item"><span class="legend-dot" style="background:#d6b019;"></span>Kuning — monitoring resmi</div>
         <div class="item"><span class="legend-dot" style="background:#3f8654;"></span>Hijau — rumor/sinyal belum diverifikasi</div>
-      </div>
+      </div></details>
     </div>
     <aside class="map-detail" aria-label="Rincian kejadian">
       <button type="button" id="detail-close" class="detail-close" aria-label="Tutup rincian kejadian">×</button>
@@ -665,6 +735,6 @@
 </div>
 </main>
 
-<script type="module" src="./assets/dashboard.js?v=20261231-intelligence"></script>
+<script type="module" src="./assets/dashboard.js?v=20261231-mapfocus"></script>
 </body>
 </html>

@@ -35,7 +35,7 @@ const REGION = {
 
 const state = {
   region: "id",
-  period: "90",
+  period: "365",
   group: "all",
   disease: "all",
   source: "all",
@@ -428,6 +428,7 @@ function populateFilters() {
 
 async function start() {
   markerLegend=$("map-legend").innerHTML;
+  $("map-legend-float").open=window.innerWidth>700;
   initMap();
   try {
     // The dataset is regenerated every 48 hours. A timestamp query avoids a
