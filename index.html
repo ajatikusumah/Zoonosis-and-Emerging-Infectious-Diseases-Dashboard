@@ -170,42 +170,94 @@
     .pub-item .pub-date { width:100%; }
     .pub-item .pub-source { width:100%; }
   }
+
+  /* Map-first landing view: all existing data panels remain below the map. */
+  body { background:#f4f5f3; }
+  header.top { padding:0; background:#fff; border-bottom:1px solid var(--color-border); }
+  .sentinel-bar { max-width:none; padding:12px 22px; display:flex; align-items:center; gap:24px; flex-wrap:wrap; min-height:64px; }
+  .brand-row { gap:9px; color:var(--color-text); text-decoration:none; }
+  .brand { font-size:20px; line-height:1.05; }
+  .brand-sub { display:block; margin-top:4px; color:var(--color-text-muted); font-size:10px; font-weight:600; letter-spacing:.045em; }
+  .sentinel-nav { display:flex; gap:18px; align-items:center; }
+  .sentinel-nav a { font-weight:600; font-size:13px; text-decoration:none; color:var(--color-text-muted); white-space:nowrap; }
+  .sentinel-nav a:hover, .sentinel-nav a:focus-visible { color:var(--color-brand-hover); text-decoration:underline; }
+  .sentinel-nav a:first-child { color:var(--color-brand-hover); }
+  .refresh-note { margin-left:auto; font-size:11px; }
+  .map-view { max-width:none; padding:12px 20px 16px; min-height:calc(100svh - 64px); display:flex; flex-direction:column; gap:8px; }
+  .map-toolbar { background:#fff; border:1px solid var(--color-border); border-radius:10px; box-shadow:var(--shadow-sm); }
+  .map-toolbar summary { display:flex; align-items:center; gap:10px; min-height:44px; padding:9px 13px; cursor:pointer; list-style:none; font-weight:700; font-size:13px; }
+  .map-toolbar summary::-webkit-details-marker { display:none; }
+  .map-toolbar summary::after { content:"▾"; margin-left:auto; color:var(--color-text-muted); }
+  .map-toolbar[open] summary::after { content:"▴"; }
+  .map-toolbar summary:focus-visible, .detail-close:focus-visible { outline:2px solid var(--color-brand); outline-offset:2px; }
+  .map-scope { font-weight:500; color:var(--color-text-muted); font-size:12px; }
+  .map-toolbar .filters { padding:12px; margin:0; border-top:1px solid var(--color-border); }
+  .map-toolbar .filter-field { min-width:0; }
+  .map-toolbar .filter-field select { width:100%; max-width:260px; }
+  .map-section { display:block; position:relative; margin:0; flex:1; min-width:0; }
+  .map-col { border-radius:12px; isolation:isolate; }
+  #map { height: max(360px, calc(100svh - 184px)); z-index:0; background:#e4ebeb; }
+  .map-legend { gap:7px 22px; padding:10px 13px; border-top:1px solid var(--color-border); color:#535955; font-size:11.5px; }
+  .map-detail { display:none; position:absolute; top:12px; right:12px; width:min(365px, calc(100% - 64px)); z-index:500; border-radius:13px; box-shadow:0 6px 24px rgba(26,29,28,.2); background:#fff; }
+  .map-detail:has(.detail-head) { display:block; }
+  .map-detail .detail-panel { max-height:calc(max(360px, 100svh - 184px) - 24px); border-radius:13px; padding-top:0; overflow:auto; }
+  .map-detail .detail-head { padding-right:48px; }
+  .detail-close { position:absolute; right:10px; top:9px; z-index:1; width:32px; height:32px; border:1px solid var(--color-border); border-radius:50%; background:#fff; color:var(--color-text); cursor:pointer; font-size:23px; line-height:1; }
+  .map-followup { padding-top:18px; }
+  .map-followup .disclaimer { margin-bottom:var(--space-4); }
+  .map-followup .stats { margin:var(--space-4) 0 var(--space-8); }
+  .map-followup .registry { table-layout:fixed; overflow-wrap:anywhere; }
+  @media (max-width:700px) {
+    .sentinel-bar { padding:10px 12px; gap:9px 12px; }
+    .brand-mark { width:31px; height:31px; }
+    .brand { font-size:18px; }
+    .brand-sub { font-size:9px; }
+    .sentinel-nav { order:3; width:100%; gap:18px; justify-content:flex-start; }
+    .sentinel-nav a { font-size:12px; }
+    .refresh-note { line-height:1.2; max-width:45%; font-size:10px; }
+    .map-view { padding:8px 10px 12px; min-height:calc(100svh - 94px); }
+    #map { height:max(320px,calc(100svh - 246px)); }
+    .map-detail { top:auto; right:8px; left:8px; bottom:100px; width:auto; }
+    .map-detail .detail-panel { max-height:min(42vh,320px); }
+    .map-legend { display:grid; grid-template-columns:1fr 1fr; gap:6px 9px; font-size:10.5px; padding:9px 10px; }
+    .map-toolbar .filters { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; }
+    .map-toolbar .filter-field:last-child { grid-column:1/-1; }
+    .map-toolbar .filter-field select { min-width:0; font-size:12px; padding-right:22px; }
+    .evidence-toggle { flex-wrap:wrap; }
+    .map-followup { padding-left:12px; padding-right:12px; }
+    .chart-row .name { width:105px; }
+    .rank-row { grid-template-columns:minmax(68px,100px) 1fr 58px; }
+    .registry td, .registry th { padding:8px 6px !important; font-size:11px !important; }
+  }
+  @media (prefers-reduced-motion:reduce) { * { scroll-behavior:auto !important; } }
 </style>
 </head>
 <body>
 
 <header class="top">
-  <div class="wrap">
-    <span class="tag tag-brand">ONE HEALTH SURVEILLANCE</span>
-    <div style="display:flex;align-items:flex-end;gap:var(--space-4);flex-wrap:wrap;margin-top:14px;">
-      <div>
-        <div class="brand-row">
-          <div class="brand-mark">
+  <div class="sentinel-bar">
+    <a class="brand-row" href="#peta" aria-label="Sentinel – kembali ke peta">
+      <div class="brand-mark">
             <svg viewBox="0 0 24 24"><polygon points="12,4 19,20 15,20 12,12 9,20 5,20" fill="var(--color-brand)"></polygon><rect x="11" y="15" width="2" height="5" fill="var(--color-text)"></rect></svg>
           </div>
-          <div class="brand">SENTINEL</div>
-        </div>
-        <div class="top-desc">Dashboard near-real-time nasional, regional, dan global untuk zoonosis &amp; penyakit infeksi emerging, dengan pemisahan tegas antara sumber resmi dan sinyal/rumor.</div>
-      </div>
-      <div class="top-actions">
-        <a class="btn" href="https://github.com/ajatikusumah/Zoonosis-and-Emerging-Infectious-Diseases-Dashboard" target="_blank" rel="noopener">Lihat repositori</a>
-        <div class="refresh-note"><span class="data-health" id="data-status">Memuat data</span><br><span id="data-updated">Pemeriksaan setiap 2 hari</span></div>
-      </div>
-    </div>
+      <div><div class="brand">SENTINEL</div><span class="brand-sub">ONE HEALTH SURVEILLANCE</span></div>
+    </a>
+    <nav class="sentinel-nav" aria-label="Navigasi dashboard">
+      <a href="#peta">Peta</a>
+      <a href="#analisis">Analisis</a>
+      <a href="#publikasi">Publikasi</a>
+      <a href="#sumber">Sumber data</a>
+    </nav>
+    <div class="refresh-note"><span class="data-health" id="data-status">Memuat data</span><br><span id="data-updated">Pembaruan berkala</span></div>
   </div>
 </header>
-
-<div class="disclaimer">
-  <div class="wrap">
-    <strong>Near-real-time, bukan pelaporan kasus waktu nyata.</strong>
-    <span class="text-muted"> Sumber resmi dan sinyal media dipisahkan. Angka yang tidak tersedia ditampilkan sebagai "—", bukan nol. Publikasi laporan tidak otomatis dihitung sebagai kejadian.</span>
-  </div>
-</div>
-
-<div class="wrap">
+<main>
+  <section class="map-view" id="peta" aria-label="Peta kejadian penyakit">
+    <details class="map-toolbar" id="map-filters">
+      <summary><span>☷ &nbsp;Filter peta</span><span class="map-scope" id="map-scope">Indonesia · 90 hari</span></summary>
   <div class="filters">
     <div class="filter-field">
-      <label>Wilayah</label>
+      <label for="f-region">Wilayah</label>
       <select id="f-region">
         <option value="id">Indonesia</option>
         <option value="asean">Asia Tenggara / ASEAN</option>
@@ -214,7 +266,7 @@
       </select>
     </div>
     <div class="filter-field">
-      <label>Kelompok penyakit</label>
+      <label for="f-group">Kelompok penyakit</label>
       <select id="f-group">
         <option value="all">Semua kelompok</option>
         <option value="Zoonosis/EID">Zoonosis &amp; EID</option>
@@ -224,7 +276,7 @@
       </select>
     </div>
     <div class="filter-field">
-      <label>Periode</label>
+      <label for="f-period">Periode</label>
       <select id="f-period">
         <option value="90">90 hari</option>
         <option value="1">24 jam</option>
@@ -235,13 +287,13 @@
       </select>
     </div>
     <div class="filter-field">
-      <label>Penyakit</label>
+      <label for="f-disease">Penyakit</label>
       <select id="f-disease">
         <option value="all">Semua penyakit</option>
       </select>
     </div>
     <div class="filter-field">
-      <label>Sumber</label>
+      <label for="f-source">Sumber</label>
       <select id="f-source">
         <option>Semua sumber aktif</option>
       </select>
@@ -255,7 +307,28 @@
       </div>
     </div>
   </div>
-
+    </details>
+  <div class="map-section">
+    <div class="map-col">
+      <div id="map"></div>
+      <div class="map-legend">
+        <div class="item"><span class="legend-dot" style="background:#d93a2b;"></span>Merah — terkonfirmasi dengan kematian</div>
+        <div class="item"><span class="legend-dot" style="background:#e58a20;"></span>Jingga — kasus/outbreak terkonfirmasi</div>
+        <div class="item"><span class="legend-dot" style="background:#d6b019;"></span>Kuning — monitoring resmi</div>
+        <div class="item"><span class="legend-dot" style="background:#3f8654;"></span>Hijau — rumor/sinyal belum diverifikasi</div>
+      </div>
+    </div>
+    <aside class="map-detail" aria-label="Rincian kejadian">
+      <button type="button" id="detail-close" class="detail-close" aria-label="Tutup rincian kejadian">×</button>
+      <div class="detail-panel" id="detail-panel"></div>
+    </aside>
+  </div>
+  </section>
+  <div class="wrap map-followup" id="analisis">
+  <div class="disclaimer">
+    <strong>Near-real-time, bukan pelaporan kasus waktu nyata.</strong>
+    <span> Sumber resmi dan sinyal media dipisahkan. Angka yang tidak tersedia ditampilkan sebagai "—", bukan nol. Publikasi laporan tidak otomatis dihitung sebagai kejadian.</span>
+  </div>
   <div class="stats">
     <div class="stat-card accent">
       <div class="label">Kejadian terkonfirmasi</div>
@@ -278,20 +351,6 @@
       <div class="sub text-muted">Data spesies/kematian hewan belum terintegrasi</div>
     </div>
   </div>
-
-  <div class="map-section">
-    <div class="map-col">
-      <div id="map"></div>
-      <div class="map-legend">
-        <div class="item"><span class="legend-dot" style="background:#d93a2b;"></span>Merah — terkonfirmasi dengan kematian</div>
-        <div class="item"><span class="legend-dot" style="background:#e58a20;"></span>Jingga — kasus/outbreak terkonfirmasi</div>
-        <div class="item"><span class="legend-dot" style="background:#d6b019;"></span>Kuning — monitoring resmi</div>
-        <div class="item"><span class="legend-dot" style="background:#3f8654;"></span>Hijau — rumor/sinyal belum diverifikasi</div>
-      </div>
-    </div>
-    <div class="detail-panel" id="detail-panel"></div>
-  </div>
-
   <section class="epi-shell" aria-labelledby="epi-title">
     <div class="epi-head">
       <div>
@@ -338,8 +397,8 @@
   <div class="chart-wrap" id="chart-wrap"></div>
 
   <div class="section-title">
-    <h2>Publikasi dan sinyal terbaru</h2>
-    <span class="text-muted" style="font-size:12px;">Maksimum 8 rekaman</span>
+    <h2 id="publikasi">Publikasi dan sinyal terbaru</h2>
+    <span class="text-muted" style="font-size:12px;">Maksimum 12 rekaman</span>
   </div>
   <div class="pub-list" id="pub-list"></div>
 
@@ -365,7 +424,7 @@
     <div class="import-note">Hanya data agregat atau sudah dide-identifikasi. Repository ini publik — baris baru tidak akan tampil kecuali lolos validasi dan ditandai eksplisit dengan <code>publish=true</code>.</div>
   </div>
 
-  <div class="section-title"><h2>Registri sumber data</h2></div>
+  <div class="section-title"><h2 id="sumber">Registri sumber data</h2></div>
   <table class="registry" id="registry-table">
     <thead><tr><th>Sumber</th><th>Cakupan</th><th>Akses</th><th>Perlakuan</th></tr></thead>
     <tbody></tbody>
@@ -375,7 +434,31 @@
     Rekaman dihimpun dari publikasi WHO, Kemenkes RI, FAO/WOAH, laboratorium rujukan, impor terotorisasi, dan media terbuka tersaring. Status “terkonfirmasi” merujuk pada sumber resmi, bukan jaminan bahwa seluruh angka telah dikonfirmasi laboratorium. Selalu buka sumber primer sebelum keputusan operasional — lihat <a href="https://github.com/ajatikusumah/Zoonosis-and-Emerging-Infectious-Diseases-Dashboard" style="color:inherit;" target="_blank" rel="noopener">repositori</a> untuk metodologi lengkap.
   </footer>
 </div>
+</main>
 
+<script>
+  (function () {
+    const scope = document.getElementById("map-scope");
+    const region = document.getElementById("f-region");
+    const period = document.getElementById("f-period");
+    const panel = document.getElementById("detail-panel");
+    const close = document.getElementById("detail-close");
+    function updateScope() {
+      scope.textContent = region.selectedOptions[0].textContent + " · " + period.selectedOptions[0].textContent;
+    }
+    region.addEventListener("change", updateScope);
+    period.addEventListener("change", updateScope);
+    document.getElementById("epi-apply-map").addEventListener("click", () => setTimeout(updateScope, 0));
+    close.addEventListener("click", () => {
+      panel.replaceChildren();
+      document.getElementById("map").focus({preventScroll:true});
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && panel.querySelector(".detail-head")) close.click();
+    });
+    updateScope();
+  })();
+</script>
 <script type="module" src="./assets/dashboard.js?v=20260825-1"></script>
 </body>
 </html>
