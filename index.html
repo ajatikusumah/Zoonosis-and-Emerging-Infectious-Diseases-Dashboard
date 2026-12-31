@@ -213,7 +213,8 @@
     .brand { font-size:18px; }
     .brand-sub { font-size:9px; }
     .sentinel-nav { order:3; width:100%; gap:18px; justify-content:flex-start; }
-    .sentinel-nav a { font-size:12px; }
+    .sentinel-nav a { font-size:11px; }
+    .sentinel-nav { gap:12px; flex-wrap:wrap; }
     .refresh-note { line-height:1.2; max-width:45%; font-size:10px; }
     .map-view { padding:8px 10px 12px; min-height:calc(100svh - 94px); }
     #map { height:max(320px,calc(100svh - 246px)); }
@@ -230,6 +231,85 @@
     .registry td, .registry th { padding:8px 6px !important; font-size:11px !important; }
   }
   @media (prefers-reduced-motion:reduce) { * { scroll-behavior:auto !important; } }
+
+/* Sentinel interactive intelligence workspace */
+.sentinel-bar { background:#fff; }
+.sentinel-nav a { color:#495560; }
+.map-view { gap:7px; }
+.map-toolbar summary { min-height:42px; }
+.map-toolbar summary>span:first-child{white-space:nowrap;}
+.map-scope{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.map-section { min-width:0; overflow:visible; }
+#map { height:max(360px,calc(100svh - 247px)); }
+.map-workbar { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:7px 11px; background:#fff; border:1px solid #e0e4e6; border-radius:10px; }
+.mode-set { display:flex; gap:3px; padding:3px; border-radius:8px; background:#edf0f2; }
+.mode-set button,.map-small-btn { border:0; font:600 12px var(--font-body); padding:8px 11px; cursor:pointer; border-radius:6px; color:#3b4a54; background:transparent; white-space:nowrap; }
+.mode-set button[aria-pressed=true] { background:#fff;color:#182b37;box-shadow:0 1px 4px #10252f24; }
+.map-small-btn { border:1px solid #d3dbe0;background:white; }
+.map-small-btn:hover { background:#eff3f5; }
+.map-small-btn:disabled { opacity:.5;cursor:default; }
+.map-timeline { display:flex; align-items:center; gap:8px; flex:1; min-width:220px; }
+.map-timeline input { min-width:70px; flex:1; accent-color:#c63520; cursor:pointer; }
+.timeline-label { min-width:102px;text-align:right;color:#41515c;font-size:11px;font-weight:700; }
+.map-caption { font-size:11px; color:#53616b; margin-left:4px; }
+.map-cluster-icon { display:flex;align-items:center;justify-content:center;background:transparent; }
+.map-cluster-icon span { width:100%;height:100%;display:grid;place-items:center;background:rgba(22,48,65,.93);color:white;border-radius:50%;border:2px solid white;box-shadow:0 2px 8px #152c3f55;font:700 14px var(--font-body); }
+.map-cluster-icon.signal span { background:#3f8654; }
+.map-event-icon { border:2px solid #fff; border-radius:50%; box-shadow:0 1px 6px #152c3f65; }
+.map-event-icon.signal { border-radius:3px; transform:rotate(0deg); border:2px dashed white; }
+.map-density-icon { background:transparent!important;border:0!important; }
+.map-density-icon span { display:grid;place-items:center;width:100%;height:100%;border-radius:50%;font:700 12px var(--font-body);color:#122d43; }
+.map-density-icon span.official { background:radial-gradient(circle,rgba(31,107,171,.78),rgba(31,107,171,.42) 36%,rgba(31,107,171,0) 73%); }
+.map-density-icon span.unverified { color:#2d5c3f;background:radial-gradient(circle,rgba(63,134,84,.8),rgba(63,134,84,.38) 36%,rgba(63,134,84,0) 73%); }
+.detail-quick { display:flex;gap:6px;flex-wrap:wrap;margin-top:10px; }
+.location-card { width:100%;background:#fff;border:0;border-bottom:1px solid #edf0f1;padding:13px 16px;text-align:left;cursor:pointer;font-family:var(--font-body);color:#24313b; }
+.location-card:hover { background:#f1f5f7; }
+.location-card strong { display:block;font-size:13px; }
+.location-card small { color:#687783;display:block;font-size:11px;margin:4px 0 0; }
+.map-detail .detail-panel { max-height:calc(max(360px,100svh - 247px) - 24px); }
+.analysis-intel { margin-bottom:26px; }
+.intel-grid { display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0; }
+.intel-card { background:#fff;border:1px solid #e1e5e7;border-radius:12px;padding:18px;min-width:0; }
+.intel-card h3 { color:#263947;font-size:16px;margin:0 0 6px;font-family:var(--font-heading); }
+.intel-card p { font-size:12px;color:#64717a;margin-top:4px; }
+.intel-bars { display:grid;gap:10px; }
+.intel-row { display:grid;grid-template-columns:minmax(65px,125px) minmax(0,1fr) 54px;align-items:center;gap:8px;font-size:12px; }
+.intel-row button { grid-column:1/-1;display:contents; }
+.intel-location-btn { appearance:none;font:inherit;background:none;border:0;text-align:left;color:#29465c;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere; }
+.intel-track { display:flex;align-items:stretch;background:#edf1f3;min-height:10px;border-radius:6px;overflow:hidden; }
+.intel-track i { display:block; }
+.intel-track .official { background:#24628b; }
+.intel-track .unverified { background:#3f8654; }
+.intel-row .count { text-align:right;font-weight:700;font-variant-numeric:tabular-nums; }
+.intel-table-scroll { overflow:auto; }
+.intel-table { border-collapse:collapse;width:100%;font-size:12px; }
+.intel-table th { font-size:10px;color:#596975;text-align:left;white-space:nowrap; }
+.intel-table th,.intel-table td { padding:8px 7px;border-bottom:1px solid #edf0f2;vertical-align:top; }
+.intel-table td.num { text-align:right;font-variant-numeric:tabular-nums; }
+.intel-link { background:none;border:0;cursor:pointer;color:#244f6b;font:600 12px var(--font-body);padding:0;text-align:left; }
+.intel-link:hover { text-decoration:underline; }
+.intel-badges { display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;font-size:11px; }
+.intel-badges .official { color:#24628b;font-weight:700; }
+.intel-badges .unverified { color:#3f8654;font-weight:700; }
+.warning-head { display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap; }
+.warning-count { border-radius:7px;background:#f3f1e7;border:1px solid #e7dfc2;color:#5e4c1e;padding:8px 12px;font-size:12px; }
+.warning-item { border-top:1px solid #edf0f2;padding:12px 0;font-size:12px; }
+.warning-item:first-child { border-top:0; }
+.warning-item .mini-badge { margin-right:4px; }
+.warning-item .intel-link { display:block;margin:5px 0; }
+#source-health { margin-top:10px;color:#6c5530;font-size:12px; }
+@media(max-width:700px) {
+ #map { height:max(320px,calc(100svh - 326px)); }
+ .map-workbar { gap:6px;padding:6px 7px; }
+ .map-timeline { flex-basis:100%;min-width:0; }
+ .map-timeline .timeline-label { min-width:94px; }
+ .map-caption { font-size:10px; }
+ .map-detail .detail-panel { max-height:min(42vh,320px); }
+ .intel-grid { grid-template-columns:1fr; }
+ .intel-row { grid-template-columns:84px minmax(0,1fr) 42px; }
+}
+@media(prefers-reduced-motion:reduce){ .map-timeline input { scroll-behavior:auto; } }
+
 </style>
 </head>
 <body>
@@ -245,6 +325,7 @@
     <nav class="sentinel-nav" aria-label="Navigasi dashboard">
       <a href="#peta">Peta</a>
       <a href="#analisis">Analisis</a>
+      <a href="#peringatan">Early warning</a>
       <a href="#publikasi">Publikasi</a>
       <a href="#sumber">Sumber data</a>
     </nav>
@@ -299,6 +380,10 @@
       </select>
     </div>
     <div class="filter-field">
+      <label for="f-location">Lokasi tercatat</label>
+      <select id="f-location"><option value="all">Semua lokasi</option></select>
+    </div>
+    <div class="filter-field">
       <label>Status bukti</label>
       <div class="evidence-toggle">
         <button type="button" class="evidence-chip on" data-ev="all">Semua</button>
@@ -308,10 +393,23 @@
     </div>
   </div>
     </details>
+  <div class="map-workbar" aria-label="Kontrol peta dan waktu">
+    <div class="mode-set" role="group" aria-label="Lapisan peta">
+      <button type="button" id="mode-markers" aria-pressed="true">● Marker</button>
+      <button type="button" id="mode-density" aria-pressed="false">◉ Kepadatan</button>
+    </div>
+    <button class="map-small-btn" type="button" id="map-reset" title="Kembalikan pusat dan zoom peta">Reset tampilan</button>
+    <div id="timeline-controls" class="map-timeline">
+      <button class="map-small-btn" type="button" id="timeline-play" aria-label="Putar linimasa">▶ Putar</button>
+      <input type="range" id="timeline-range" min="0" max="0" value="0" aria-label="Batas bulan publikasi kumulatif" disabled>
+      <output class="timeline-label" id="timeline-label" for="timeline-range">Semua bulan</output>
+    </div>
+  </div>
+  <div class="map-caption" id="map-caption" aria-live="polite">Memuat rekaman… · Linimasa berdasarkan bulan publikasi, bukan tanggal onset.</div>
   <div class="map-section">
     <div class="map-col">
       <div id="map"></div>
-      <div class="map-legend">
+      <div class="map-legend" id="map-legend">
         <div class="item"><span class="legend-dot" style="background:#d93a2b;"></span>Merah — terkonfirmasi dengan kematian</div>
         <div class="item"><span class="legend-dot" style="background:#e58a20;"></span>Jingga — kasus/outbreak terkonfirmasi</div>
         <div class="item"><span class="legend-dot" style="background:#d6b019;"></span>Kuning — monitoring resmi</div>
@@ -337,21 +435,39 @@
     </div>
     <div class="stat-card">
       <div class="label">Rumor / sinyal</div>
-      <div class="value" id="stat-rumor">0</div>
-      <div class="sub text-muted">0 baru dalam periode ini</div>
+      <div class="value" id="stat-rumor">—</div>
+      <div class="sub text-muted">Memuat sinyal…</div>
     </div>
     <div class="stat-card accent">
-      <div class="label">Kasus manusia terkonfirmasi</div>
+      <div class="label">Rekaman dengan angka kasus manusia</div>
       <div class="value" id="stat-human">—</div>
       <div class="sub text-muted" id="stat-human-sub">—</div>
     </div>
     <div class="stat-card">
-      <div class="label">Outbreak hewan terkonfirmasi</div>
+      <div class="label">Rekaman dengan angka outbreak hewan</div>
       <div class="value placeholder" id="stat-animal">—</div>
-      <div class="sub text-muted">Data spesies/kematian hewan belum terintegrasi</div>
+      <div class="sub text-muted">Memuat rekaman resmi…</div>
     </div>
   </div>
-  <section class="epi-shell" aria-labelledby="epi-title">
+<section class="analysis-intel" aria-labelledby="current-analysis-title">
+  <div class="section-title"><h2 id="current-analysis-title">Analisis situasi terfilter</h2><span class="text-muted" id="analysis-scope" style="font-size:12px;"></span></div>
+  <div class="intel-badges"><span class="official">● Rekaman resmi</span><span class="unverified">◆ Sinyal belum diverifikasi</span><span>Jumlah rekaman, bukan jumlah kasus.</span></div>
+  <div class="intel-grid">
+    <div class="intel-card"><h3>Distribusi temporal</h3><p>Berdasarkan bulan publikasi/rekaman; bukan kurva onset.</p><div id="current-trend" class="intel-bars"></div></div>
+    <div class="intel-card"><h3>Perbandingan lokasi tercatat</h3><p>Klik nama lokasi untuk memfokuskan peta dan semua indikator.</p><div id="current-locations" class="intel-bars"></div></div>
+    <div class="intel-card"><h3>Informasi kesehatan manusia</h3><p>Angka per rekaman resmi; tidak dijumlahkan lintas penyakit, sumber atau periode.</p><div class="intel-table-scroll" id="current-human"></div></div>
+    <div class="intel-card"><h3>Informasi kesehatan hewan</h3><p>Outbreak, sakit, dan mati disajikan terpisah; per rekaman resmi dan spesies.</p><div class="intel-table-scroll" id="current-animal"></div></div>
+  </div>
+</section>
+<section class="analysis-intel" id="peringatan" aria-labelledby="warning-title">
+  <div class="warning-head"><div><h2 id="warning-title">Early warning centre</h2><p class="text-muted" style="font-size:12px;margin:4px 0;">Berbasis rekaman publik dan filter aktif; bukan sistem notifikasi real-time atau penetapan status wabah.</p></div><span class="warning-count" id="warning-summary">Memuat…</span></div>
+  <div id="source-health" aria-live="polite"></div>
+  <div class="intel-grid">
+    <article class="intel-card"><h3>Kejadian resmi terbaru</h3><p>Urut berdasarkan tanggal rekaman/publikasi; cek sumber primer.</p><div id="warning-official"></div></article>
+    <article class="intel-card"><h3>Sinyal yang memerlukan verifikasi</h3><p>Sinyal bukan konfirmasi wabah. Tidak dihitung sebagai kejadian resmi.</p><div id="warning-signals"></div></article>
+  </div>
+</section>
+    <section class="epi-shell" aria-labelledby="epi-title">
     <div class="epi-head">
       <div>
         <div class="epi-kicker">Analisis epidemiologi · fase 1</div>
@@ -390,10 +506,7 @@
     </div>
   </section>
 
-  <div class="section-title">
-    <h2>Kejadian menurut lokasi</h2>
-    <span class="text-muted" style="font-size:12px;">Kejadian manusia dan hewan; laporan publikasi tidak menaikkan KPI</span>
-  </div>
+  <div class="section-title"><h2>Daftar kejadian terfilter</h2><span class="text-muted" style="font-size:12px;">Jumlah rekaman; klik untuk rincian. Publikasi tidak dihitung.</span></div>
   <div class="chart-wrap" id="chart-wrap"></div>
 
   <div class="section-title">
@@ -436,29 +549,6 @@
 </div>
 </main>
 
-<script>
-  (function () {
-    const scope = document.getElementById("map-scope");
-    const region = document.getElementById("f-region");
-    const period = document.getElementById("f-period");
-    const panel = document.getElementById("detail-panel");
-    const close = document.getElementById("detail-close");
-    function updateScope() {
-      scope.textContent = region.selectedOptions[0].textContent + " · " + period.selectedOptions[0].textContent;
-    }
-    region.addEventListener("change", updateScope);
-    period.addEventListener("change", updateScope);
-    document.getElementById("epi-apply-map").addEventListener("click", () => setTimeout(updateScope, 0));
-    close.addEventListener("click", () => {
-      panel.replaceChildren();
-      document.getElementById("map").focus({preventScroll:true});
-    });
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && panel.querySelector(".detail-head")) close.click();
-    });
-    updateScope();
-  })();
-</script>
-<script type="module" src="./assets/dashboard.js?v=20260825-1"></script>
+<script type="module" src="./assets/dashboard.js?v=20261231-intelligence"></script>
 </body>
 </html>
